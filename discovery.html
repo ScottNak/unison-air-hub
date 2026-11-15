@@ -89,6 +89,7 @@
   .ph .gapbox { flex: 0 0 auto; margin-left: auto; white-space: nowrap; }
   .ph .gapnum { font-size: 22px; font-weight: 800; line-height: 1.1; }
   .ph .qual { font-size: 12.5px; font-weight: 700; color: #2d2d42; margin-right: 6px; }
+  .ph .was { font-size: 14px; font-weight: 700; color: #888; margin-right: 8px; }
   .info { font-size: 12px; color: #555; margin-bottom: 8px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .info b { color: #2d2d42; }
   .rm { margin-left: auto; appearance: none; font: inherit; font-size: 11.5px; font-weight: 800; color: #c62828;
@@ -106,6 +107,7 @@
   table.team td { width: 1%; }
   table.team td.song { width: 100%; max-width: 0; }
   tr.lead td { font-weight: 700; background: #efeff7; }
+  table.team tr.hl td, table.team tr[data-slot]:hover td { background: var(--hl-bg); }
   tr.flat td { color: #999; }
   tr.flat .kind { opacity: .55; }
   tr.flat .pos, tr.flat .neg, tr.flat .zero { color: #aaa; font-weight: 700; }
@@ -135,7 +137,7 @@
 </style>
 </head>
 <body>
-<div class="page-version-badge">v2</div>
+<div class="page-version-badge">v3</div>
 <div class="wrap">
   <div class="note">
     Accuracy depends on your owned cards in the <a href="catalog.html" target="_top">Card Database</a>,
@@ -701,6 +703,29 @@ function bestNormalTeam(pool, ctx) {
 
     var chosenSupports = shortlistSupportsForCenter(centerCard, pool, ctx)[0];
     var scored = normalTeamScored(centerCard, chosenSupports, lsvo, lsda, lspe, ctx);
+
+    
+    
+    
+    
+    var supportGroups = {};
+    chosenSupports.forEach(function(c) { supportGroups[c.groupKey] = true; });
+    var altCenter = null, altTotal = scored.teamTotal;
+    centerCandidates.forEach(function(c) {
+      if (c === centerCard || supportGroups[c.groupKey]) return;
+      var t = normalTeamTotal(c, chosenSupports, lsvo, lsda, lspe, ctx);
+      if (t > altTotal) { altTotal = t; altCenter = c; }
+    });
+    if (altCenter) {
+      
+      var altSupports = shortlistSupportsForCenter(altCenter, pool, ctx)[0];
+      var altScored = normalTeamScored(altCenter, altSupports, lsvo, lsda, lspe, ctx);
+      if (altScored.teamTotal < altTotal) {
+        altScored = normalTeamScored(altCenter, chosenSupports, lsvo, lsda, lspe, ctx);
+      }
+      centerCard = altCenter;
+      scored = altScored;
+    }
     if (!best || scored.teamTotal > best.teamTotal) {
       best = {skillText: skillText, teamTotal: scored.teamTotal, center: [scored.leaderScore, centerCard], supports: scored.scoredSupports};
     }
@@ -1540,6 +1565,43 @@ function searchTeam(center, letter, mode, quick) {
   return makeSpec(mech, center, r[0] || []);
 }
 
+
+
+
+var POLISH_ROUNDS = 8;
+function polishTeam(spec, letter, mode) {
+  var b = getBase(), inp = b.inputs, jp = LETTER_TO_JP[letter], isAll = letter === 'A';
+  var keep = mode === 'own' ? ownOrUpgrade : ownOrObtainable;
+  var pool = (isAll ? inp.pool : (inp.poolByColor[jp] || [])).filter(keep);
+  if (spec.mech === 'veaut' && !isAll) pool = veautExtendedPool(spec.leader, jp, pool, inp.poolByColor, keep);
+  var e = emptyDelta();
+  pool = pool.filter(function(c) { return c.groupKey !== spec.leader.groupKey; });
+  var under = pool.map(function(c) { return cardUnder(c, e); });
+  for (var round = 0; round < POLISH_ROUNDS; round++) {
+    var ctx = deltaCtx(makeScorer(spec), e), L = cardUnder(spec.leader, e);
+    var sup = spec.supports.map(function(c) { return cardUnder(c, e); });
+    var T = teamTotalWith(spec.mech, L, sup, ctx), best = null;
+    for (var k = 0; k < pool.length; k++) {
+      var c = pool[k];
+      for (var i = 0; i < sup.length; i++) {
+        var clash = false;
+        for (var j = 0; j < sup.length; j++) {
+          if (j !== i && spec.supports[j].groupKey === c.groupKey) { clash = true; break; }
+        }
+        if (clash) continue;
+        var trial = sup.slice();
+        trial[i] = under[k];
+        var t = teamTotalWith(spec.mech, L, trial, ctx);
+        if (t > T * (1 + 1e-9) && (!best || t > best.t)) best = {t: t, i: i, c: c};
+      }
+    }
+    if (!best) break;
+    var next = spec.supports.slice();
+    next[best.i] = best.c;
+    spec = makeSpec(spec.mech, spec.leader, next);
+  }
+  return spec;
+}
 function makeScorer(spec) {
   var b = getBase();
   var extra = spec.ids.filter(function(id) { return !b.owned[id]; });
@@ -1644,13 +1706,17 @@ function teamEntry(spec, letter, current, added) {
 
 
 
-function standInGain(entry, idx) {
+
+
+function standInFor(entry, idx) {
+  entry.standT = entry.standT || {};
+  if (idx in entry.standT) return entry.standT[idx];
   if (!entry.sc) entry.sc = makeScorer(entry.spec);
   var b = getBase(), spec = entry.spec, letter = entry.letter, inp = b.inputs, jp = LETTER_TO_JP[letter];
   var pool = letter === 'A' ? inp.pool.filter(function(c) { return b.owned[c.id]; }) : (inp.ownedByColor[jp] || []);
   if (spec.mech === 'veaut' && letter !== 'A') pool = veautExtendedPool(spec.leader, jp, pool, inp.ownedByColor, null);
   var others = teamCards(spec).filter(function(c, j) { return j !== idx + 1; });
-  var e = emptyDelta(), T = scoreSpec(entry.sc, spec, e), best = null;
+  var e = emptyDelta(), best = null;
   pool.forEach(function(c) {
     if (others.some(function(o) { return o.groupKey === c.groupKey; })) return;
     var sup = spec.supports.slice();
@@ -1658,7 +1724,75 @@ function standInGain(entry, idx) {
     var t = scoreSpec(entry.sc, makeSpec(spec.mech, spec.leader, sup), e);
     if (!best || t > best.t) best = {t: t, card: c};
   });
-  return best ? {pct: (T / best.t - 1) * 100, card: best.card} : null;
+  return (entry.standT[idx] = best);
+}
+
+
+function standInGain(entry, idx) {
+  var s = standInFor(entry, idx);
+  if (!s) return null;
+  var T = scoreSpec(entry.sc, entry.spec, emptyDelta());
+  return {pct: (T / s.t - 1) * 100, card: s.card};
+}
+
+
+
+
+var WORTH_ROWS = 8;
+function worthList(entry) {
+  if (!entry.sc) entry.sc = makeScorer(entry.spec);
+  var b = getBase(), inp = b.inputs, letter = entry.letter, jp = LETTER_TO_JP[letter], spec = entry.spec, mech = spec.mech;
+  var e = emptyDelta(), ctx = deltaCtx(entry.sc, e);
+  var L = cardUnder(spec.leader, e), sup = spec.supports.map(function(c) { return cardUnder(c, e); });
+  var get = function(c) { return !b.owned[c.id] && c.obtainable; };
+  var pool = (letter === 'A' ? inp.pool : (inp.poolByColor[jp] || [])).filter(get);
+  if (mech === 'veaut' && letter !== 'A') pool = veautExtendedPool(spec.leader, jp, pool, inp.poolByColor, get);
+  var inTeam = {}, byGroup = {};
+  teamCards(spec).forEach(function(c) { inTeam[c.groupKey] = true; });
+  pool.forEach(function(c) {
+    if (inTeam[c.groupKey]) return;
+    var x = cardUnder(c, e), best = null, slot = -1;
+    for (var i = 0; i < sup.length; i++) {
+      var trial = sup.slice();
+      trial[i] = x;
+      var t = teamTotalWith(mech, L, trial, ctx);
+      if (t !== null && t !== undefined && (best === null || t > best)) { best = t; slot = i; }
+    }
+    if (best === null) return;
+    var prev = byGroup[c.groupKey];
+    if (!prev || best > prev.t) byGroup[c.groupKey] = {card: c, t: best, slot: slot};
+  });
+  var rows = Object.keys(byGroup).map(function(k) {
+    var r = byGroup[k], st = standInFor(entry, r.slot);
+    r.replaces = spec.supports[r.slot];
+    r.stand = st ? st.card : null;
+    r.pct = st ? (r.t / st.t - 1) * 100 : null;
+    return r;
+  }).filter(function(r) { return r.pct === null || r.pct >= 0.05; });
+  rows.sort(function(a, z) {
+    if ((a.pct === null) !== (z.pct === null)) return a.pct === null ? 1 : -1;
+    return a.pct === null ? z.t - a.t : z.pct - a.pct;
+  });
+  rows = rows.slice(0, WORTH_ROWS);
+  var T = scoreSpec(entry.sc, spec, e);
+  rows.forEach(function(r) { r.gapAlt = ((1 + entry.gap / 100) * r.t / T - 1) * 100; });
+  return rows;
+}
+function worthHtml(entry) {
+  if (!entry.worth) entry.worth = worthList(entry);
+  var b = getBase(), k = entry.letter;
+  var h = '<div class="sub" style="margin-top:16px;color:' + textOf(k) + '">Other Cards To Look At</div>';
+  if (!entry.worth.length) return h + '<div class="foot">No other card you could get would help this team.</div>';
+  return h + '<table class="team"><thead><tr><th>Color</th><th>Member</th><th>Card / Song</th><th>Status</th><th class="num">Gain</th></tr></thead><tbody>' +
+    entry.worth.map(function(r, i) {
+      var x = r.card, rp = 'In place of ' + uniairName(r.replaces.member) + ' / ' + r.replaces.song;
+      var val = r.stand
+        ? '<td class="num" title="' + esc(rp + '. vs your best owned card in that slot: ' + uniairName(r.stand.member) + ' / ' + r.stand.song) + '">' + pct(r.pct) + '</td>'
+        : '<td class="num stand" title="' + esc(rp + '. None of your cards can sit in that slot') + '">&mdash;</td>';
+      return '<tr data-slot="' + (r.slot + 1) + '" data-w="' + i + '"><td>' + sq(x.color) + '</td><td title="' + esc(uniairName(x.member)) + '">' + esc(uniairName(x.member)) + '</td>' +
+        '<td class="song" title="' + esc(x.song) + '">' + esc(x.song) + '</td><td>' + pill(classifyAcquisition(x, b.owned).tag) + '</td>' + val + '</tr>';
+    }).join('') + '</tbody></table>' +
+    '<div class="foot">Can be used to replace a card in the above team (at a lower gain)</div>';
 }
 function candidates(letter, mode) {
   var b = getBase(), cards = leadableCards(letter);
@@ -1700,7 +1834,9 @@ function computeSection(letter, mode, done) {
   }).sort(byRank).slice(0, FINALISTS).map(function(q) {
     var s = searchTeam(q.leader, letter, mode, false);
     s.rank = scoreSpec(base, s, e);
-    return s.rank >= q.rank ? s : q;
+    var w = polishTeam(s.rank >= q.rank ? s : q, letter, mode);
+    w.rank = scoreSpec(base, w, e);
+    return w;
   }).sort(byRank).slice(0, 3);
   return {current: current, entries: top.map(function(s) { return teamEntry(s, letter, current, false); })};
 }
@@ -1710,7 +1846,7 @@ function addedEntry(mode, id) {
   var letter = JP_TO_LETTER[card.color];
   var curRes = baseBest(letter);
   if (!curRes) return null;
-  return teamEntry(searchTeam(card, letter, mode, false), letter, specOf(curRes), true);
+  return teamEntry(polishTeam(searchTeam(card, letter, mode, false), letter, mode), letter, specOf(curRes), true);
 }
 
 var RESULTS = {};
@@ -1719,7 +1855,7 @@ var RESULTS = {};
 
 var CACHE_KEY = 'uniair_public_discovery_results_v1';
 var CACHE_SV = 1;
-var PAGE_VERSION = 'v2';
+var PAGE_VERSION = 'v3';
 function cacheFp() {
   var b = getBase();
   return inputsFingerprint(b.owned, b.kz, b.disco, b.inputs.pool) + '|' + PAGE_VERSION;
@@ -1915,7 +2051,25 @@ function render() {
   renderPanel();
 }
 
+
+
+function gapBoxHtml(entry, r) {
+  var k = entry.letter;
+  if (r) return '<span class="qual">vs best ' + COLOR_LABEL[k] + ':</span><s class="was">' +
+    (entry.isBest ? 'Best' : esc(pctText(entry.gap))) + '</s><span class="gapnum">' + pct(r.gapAlt) + '</span>';
+  return entry.isBest ? '<span class="gapnum best">Best</span>'
+    : '<span class="qual">vs best ' + COLOR_LABEL[k] + ':</span><span class="gapnum">' + pct(entry.gap) + '</span>';
+}
+var HOVER_W = null;
+function showAlt(w) {
+  if (w === HOVER_W) return;
+  HOVER_W = w;
+  var entry = findEntry(SEL), box = document.querySelector('#panel .gapbox');
+  if (!entry || !box) return;
+  box.innerHTML = gapBoxHtml(entry, w === null ? null : (entry.worth || [])[w] || null);
+}
 function renderPanel() {
+  HOVER_W = null;
   var P = document.getElementById('panel');
   var entry = findEntry(SEL);
   P.classList.remove('nopass');
@@ -1923,13 +2077,12 @@ function renderPanel() {
   var k = entry.letter, spec = entry.spec, c = spec.leader, b = getBase();
   P.style.setProperty('--ph-bg', tintBg(k, 0.28));
   P.style.setProperty('--ph-bd', borderOf(k));
+  P.style.setProperty('--hl-bg', tintBg(k, 0.30));
   P.classList.toggle('nopass', entry.nopass);
   var need = teamCards(spec).filter(function(x) { return !b.owned[x.id]; });
   var h = '<div class="ph"><div class="ph-l"><div class="ph-t">' + sq(c.color) + '<span class="title">' + esc(uniairName(c.member)) + ' / ' + esc(c.song) + '</span>' +
     (entry.nopass ? '<span class="np" title="Even with every disco &amp; coaching line done it reaches ' + esc(pctText(entry.reach)) + ' vs your best">Difficult to become best team</span>' : '') + '</div></div>' +
-    '<span class="gapbox">' + (entry.isBest
-      ? '<span class="gapnum best">Best</span>'
-      : '<span class="qual">vs best ' + COLOR_LABEL[k] + ':</span><span class="gapnum">' + pct(entry.gap) + '</span>') + '</span>' +
+    '<span class="gapbox">' + gapBoxHtml(entry, null) + '</span>' +
     '</div>';
   h += '<div class="info"><span><b>Effective Center Skill:</b> ' + esc(entry.label) + ' &nbsp; <b>Best Front Skin:</b> ' + esc(entry.skin) + '</span>' +
     (entry.added ? '<button class="rm" type="button" data-id="' + SEL.added + '">Remove from Added</button>' : '') + '</div>';
@@ -1953,18 +2106,19 @@ function renderPanel() {
                    : '<td class="num stand" title="None of your cards can sit in that slot">&mdash;</td>';
         }
       }
-      return '<tr class="' + (j ? '' : 'lead') + '"><td>' + sq(x.color) + '</td><td title="' + esc(uniairName(x.member)) + '">' +
+      return '<tr class="' + (j ? '' : 'lead') + '" data-j="' + j + '"><td>' + sq(x.color) + '</td><td title="' + esc(uniairName(x.member)) + '">' +
         esc(uniairName(x.member)) + '</td><td class="song" title="' + esc(x.song) + '">' + esc(x.song) + '</td><td>' + pill(tag) + '</td>' + val + '</tr>';
     }).join('') + '</tbody></table>' +
-    (anyNeed ? '<div class="foot">The gains for this team are assumed in the top right percent value.</div>' : '');
-  h += '<div class="sub" style="margin-top:16px">Additional Gains: Kizuna</div>' +
+    (anyNeed ? '<div class="foot">The gains for this team are assumed in the top right percent value.</div>' : '') +
+    (MODE !== 'own' ? worthHtml(entry) : '') + '</div>';
+  var kzHtml = '<div class="sub" style="margin-top:16px">Additional Gains: Kizuna</div>' +
     '<table><colgroup><col><col style="width:64px"><col style="width:130px"></colgroup>' +
     '<thead><tr><th>Member</th><th class="num">Now</th><th class="num">Gain (Per 10 LV)</th></tr></thead><tbody>' +
     entry.kz.map(function(z) {
       var flat = !entry.isBest && z.val < 0.05;
       return '<tr' + (flat ? ' class="flat"' : '') + '><td>' + esc(uniairName(z.member)) + star(z.onBest) + '</td>' +
         '<td class="num">' + z.level + '</td><td class="num">' + pct2(z.val) + '</td></tr>';
-    }).join('') + '</tbody></table></div>';
+    }).join('') + '</tbody></table>';
   h += '<div><div class="sub">Additional Gains: Disco &amp; Coaching</div>';
   if (entry.lines.length) {
     h += '<table><colgroup><col style="width:76px"><col><col style="width:150px"><col style="width:72px"></colgroup>' +
@@ -1979,6 +2133,7 @@ function renderPanel() {
   } else {
     h += '<div class="foot">Every disco and coaching song on this team is already at 500.</div>';
   }
+  h += kzHtml;
   if (!entry.isBest && (entry.lines.concat(entry.kz).some(function(x) { return x.onBest; }))) {
     h += '<div class="foot">&#9733; = This member is also on your best team</div>';
   }
@@ -2112,6 +2267,18 @@ document.getElementById('grids').addEventListener('click', function(e) {
   if (!c) return;
   SEL = JSON.parse(c.dataset.sel);
   render();
+});
+
+
+document.getElementById('panel').addEventListener('mouseover', function(e) {
+  var row = e.target.closest('tr[data-slot]');
+  var want = row ? row.dataset.slot : null;
+  document.querySelectorAll('#panel tr[data-j]').forEach(function(tr) { tr.classList.toggle('hl', tr.dataset.j === want); });
+  showAlt(row ? +row.dataset.w : null);
+});
+document.getElementById('panel').addEventListener('mouseleave', function() {
+  document.querySelectorAll('#panel tr.hl').forEach(function(tr) { tr.classList.remove('hl'); });
+  showAlt(null);
 });
 document.getElementById('panel').addEventListener('click', function(e) {
   var btn = e.target.closest('.rm');

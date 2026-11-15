@@ -151,7 +151,7 @@
 </style>
 </head>
 <body>
-<div class="page-version-badge">v29</div>
+<div class="page-version-badge">v30</div>
 <div class="wrap">
   <div class="note">
     <div class="note-text">
@@ -674,6 +674,29 @@ function bestNormalTeam(pool, ctx) {
 
     var chosenSupports = shortlistSupportsForCenter(centerCard, pool, ctx)[0];
     var scored = normalTeamScored(centerCard, chosenSupports, lsvo, lsda, lspe, ctx);
+
+    
+    
+    
+    
+    var supportGroups = {};
+    chosenSupports.forEach(function(c) { supportGroups[c.groupKey] = true; });
+    var altCenter = null, altTotal = scored.teamTotal;
+    centerCandidates.forEach(function(c) {
+      if (c === centerCard || supportGroups[c.groupKey]) return;
+      var t = normalTeamTotal(c, chosenSupports, lsvo, lsda, lspe, ctx);
+      if (t > altTotal) { altTotal = t; altCenter = c; }
+    });
+    if (altCenter) {
+      
+      var altSupports = shortlistSupportsForCenter(altCenter, pool, ctx)[0];
+      var altScored = normalTeamScored(altCenter, altSupports, lsvo, lsda, lspe, ctx);
+      if (altScored.teamTotal < altTotal) {
+        altScored = normalTeamScored(altCenter, chosenSupports, lsvo, lsda, lspe, ctx);
+      }
+      centerCard = altCenter;
+      scored = altScored;
+    }
     if (!best || scored.teamTotal > best.teamTotal) {
       best = {skillText: skillText, teamTotal: scored.teamTotal, center: [scored.leaderScore, centerCard], supports: scored.scoredSupports};
     }
@@ -1400,7 +1423,7 @@ var RESULTS_KEY = 'uniair_public_bestteams_results_v1';
 
 
 
-var RESULTS_SCHEMA = 'v29';
+var RESULTS_SCHEMA = 'v30';
 var RESULTS_FP = null;
 var CACHED_ALL = null;
 
