@@ -1,6 +1,372 @@
 {
  "entries": [
   {
+   "version": "db32-2026-11-21",
+   "date": "2026-11-21",
+   "added": 44,
+   "cardCount": 5748,
+   "titles": [
+    "I want Tomorrow to Come+",
+    "僕は僕を好きになれない+",
+    "卒業写真だけが知ってる+",
+    "SUZUKA+"
+   ],
+   "cards": [
+    {
+     "id": 6719,
+     "color": "G",
+     "memberEn": "Yamashita Shizuki",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Pe85%",
+     "sk": 0.0372
+    },
+    {
+     "id": 6720,
+     "color": "Y",
+     "memberEn": "Nakashima Yuzuki",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Vo70%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6721,
+     "color": "R",
+     "memberEn": "Yamasaki Ten",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Da70%",
+     "sk": 0.0314
+    },
+    {
+     "id": 6722,
+     "color": "B",
+     "memberEn": "Tamura Hono",
+     "title": "I want Tomorrow to Come+",
+     "cs": "DaPe50%",
+     "sk": 0.0222
+    },
+    {
+     "id": 6723,
+     "color": "Y",
+     "memberEn": "Ozono Rei",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Vo70%",
+     "sk": 0.0067
+    },
+    {
+     "id": 6724,
+     "color": "R",
+     "memberEn": "Matono Mio",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Pe70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6725,
+     "color": "P",
+     "memberEn": "Mukai Itoha",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Da70%",
+     "sk": 0.0052
+    },
+    {
+     "id": 6726,
+     "color": "R",
+     "memberEn": "Fujiyoshi Karin",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Da85%",
+     "sk": 0.034
+    },
+    {
+     "id": 6727,
+     "color": "P",
+     "memberEn": "Moriya Rena",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Vo70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6728,
+     "color": "B",
+     "memberEn": "Taniguchi Airi",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Pe70%",
+     "sk": 0.0232
+    },
+    {
+     "id": 6729,
+     "color": "G",
+     "memberEn": "Morita Hikaru",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Vo70%",
+     "sk": 0.0163
+    },
+    {
+     "id": 6730,
+     "color": "B",
+     "memberEn": "Murayama Miu",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Vo70%+仕上がり度50%",
+     "sk": 0.0078
+    },
+    {
+     "id": 6731,
+     "color": "R",
+     "memberEn": "Takemoto Yui",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Da70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6732,
+     "color": "Y",
+     "memberEn": "Matsuda Rina",
+     "title": "I want Tomorrow to Come+",
+     "cs": "Pe70%",
+     "sk": 0.0196
+    },
+    {
+     "id": 6733,
+     "color": "B",
+     "memberEn": "Murai Yu",
+     "title": "僕は僕を好きになれない+",
+     "cs": "DaPe50%",
+     "sk": 0.0372
+    },
+    {
+     "id": 6734,
+     "color": "G",
+     "memberEn": "Endo Hikari",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Pe70%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6735,
+     "color": "R",
+     "memberEn": "Ishimori Rika",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Vo70%",
+     "sk": 0.0246
+    },
+    {
+     "id": 6736,
+     "color": "P",
+     "memberEn": "Kojima Nagisa",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Pe70%",
+     "sk": 0.0222
+    },
+    {
+     "id": 6737,
+     "color": "Y",
+     "memberEn": "Inoue Rina",
+     "title": "僕は僕を好きになれない+",
+     "cs": "スキル発動率2.25倍",
+     "sk": 0.0
+    },
+    {
+     "id": 6738,
+     "color": "P",
+     "memberEn": "Odakura Reina",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Vo85%",
+     "sk": 0.034
+    },
+    {
+     "id": 6739,
+     "color": "Y",
+     "memberEn": "Masumoto Kira",
+     "title": "僕は僕を好きになれない+",
+     "cs": "VoDa50%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6740,
+     "color": "B",
+     "memberEn": "Endo Riko",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Pe70%",
+     "sk": 0.0232
+    },
+    {
+     "id": 6741,
+     "color": "R",
+     "memberEn": "Onuma Akiho",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Da70%",
+     "sk": 0.0201
+    },
+    {
+     "id": 6742,
+     "color": "G",
+     "memberEn": "Kosaka Marino",
+     "title": "僕は僕を好きになれない+",
+     "cs": "Vo70%",
+     "sk": 0.0052
+    },
+    {
+     "id": 6743,
+     "color": "P",
+     "memberEn": "Kosaka Nao",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Vo85%",
+     "sk": 0.0372
+    },
+    {
+     "id": 6744,
+     "color": "G",
+     "memberEn": "Yamaguchi Haruyo",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Pe70%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6745,
+     "color": "Y",
+     "memberEn": "Fujishima Kaho",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Da70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6746,
+     "color": "B",
+     "memberEn": "Kamimura Hinano",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "VoPe50%",
+     "sk": 0.0201
+    },
+    {
+     "id": 6747,
+     "color": "R",
+     "memberEn": "Miyachi Sumire",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Da70%",
+     "sk": 0.0078
+    },
+    {
+     "id": 6748,
+     "color": "G",
+     "memberEn": "Morimoto Marie",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Pe85%",
+     "sk": 0.034
+    },
+    {
+     "id": 6749,
+     "color": "Y",
+     "memberEn": "Shogenji Yoko",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Da70%",
+     "sk": 0.0314
+    },
+    {
+     "id": 6750,
+     "color": "P",
+     "memberEn": "Hirao Honoka",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Vo70%",
+     "sk": 0.0232
+    },
+    {
+     "id": 6751,
+     "color": "Y",
+     "memberEn": "Kanemura Miku",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Da70%",
+     "sk": 0.0222
+    },
+    {
+     "id": 6752,
+     "color": "R",
+     "memberEn": "Yamashita Haruka",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Pe70%+仕上がり度50%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6753,
+     "color": "B",
+     "memberEn": "Matsuda Konoka",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "Vo70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6754,
+     "color": "B",
+     "memberEn": "Kawata Hina",
+     "title": "卒業写真だけが知ってる+",
+     "cs": "DaPe50%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6755,
+     "color": "P",
+     "memberEn": "Tomita Suzuka",
+     "title": "SUZUKA+",
+     "cs": "VoPe50%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6756,
+     "color": "Y",
+     "memberEn": "Hiraoka Mitsuki",
+     "title": "SUZUKA+",
+     "cs": "Da85%",
+     "sk": 0.035
+    },
+    {
+     "id": 6757,
+     "color": "B",
+     "memberEn": "Takahashi Mikuni",
+     "title": "SUZUKA+",
+     "cs": "Vo70%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6758,
+     "color": "R",
+     "memberEn": "Shimizu Rio",
+     "title": "SUZUKA+",
+     "cs": "スキル発動率2.25倍",
+     "sk": 0.025
+    },
+    {
+     "id": 6759,
+     "color": "G",
+     "memberEn": "Takeuchi Kirari",
+     "title": "SUZUKA+",
+     "cs": "Vo70%",
+     "sk": 0.0222
+    },
+    {
+     "id": 6760,
+     "color": "Y",
+     "memberEn": "Konishi Nanami",
+     "title": "SUZUKA+",
+     "cs": "Pe70%",
+     "sk": 0.0067
+    },
+    {
+     "id": 6761,
+     "color": "P",
+     "memberEn": "Ishizuka Tamaki",
+     "title": "SUZUKA+",
+     "cs": "Vo70%",
+     "sk": 0.0068
+    },
+    {
+     "id": 6762,
+     "color": "B",
+     "memberEn": "Watanabe Rina",
+     "title": "SUZUKA+",
+     "cs": "Da70%",
+     "sk": 0.0204
+    }
+   ]
+  },
+  {
    "version": "db31-2026-11-10",
    "date": "2026-11-10",
    "added": 37,
@@ -1778,193 +2144,6 @@
    "titles": [],
    "cards": [],
    "note": "fixed 2 cards that still had all40% as center skill"
-  },
-  {
-   "version": "db12-2026-08-29",
-   "date": "2026-08-29",
-   "added": 22,
-   "cardCount": 5508,
-   "titles": [
-    "MV Addiction"
-   ],
-   "cards": [
-    {
-     "id": 6501,
-     "color": "B",
-     "memberEn": "Yamasaki Ten",
-     "title": "MV Addiction",
-     "cs": "Da85%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6502,
-     "color": "P",
-     "memberEn": "Murayama Miu",
-     "title": "MV Addiction",
-     "cs": "ALL45%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6503,
-     "color": "Y",
-     "memberEn": "Ōnuma Akiho",
-     "title": "MV Addiction",
-     "cs": "Vo70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6504,
-     "color": "G",
-     "memberEn": "Masumoto Kira",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6505,
-     "color": "B",
-     "memberEn": "Mukai Itoha",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6506,
-     "color": "P",
-     "memberEn": "Matono Mio",
-     "title": "MV Addiction",
-     "cs": "Vo70%",
-     "sk": 0.0234
-    },
-    {
-     "id": 6507,
-     "color": "R",
-     "memberEn": "Morita Hikaru",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0245
-    },
-    {
-     "id": 6508,
-     "color": "P",
-     "memberEn": "Fujiyoshi Karin",
-     "title": "MV Addiction",
-     "cs": "Vo85%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6509,
-     "color": "G",
-     "memberEn": "Nakashima Yuzuki",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6510,
-     "color": "B",
-     "memberEn": "Kojima Nagisa",
-     "title": "MV Addiction",
-     "cs": "ALL45%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6511,
-     "color": "P",
-     "memberEn": "Endō Hikari",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6512,
-     "color": "R",
-     "memberEn": "Moriya Rena",
-     "title": "MV Addiction",
-     "cs": "Vo70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6513,
-     "color": "Y",
-     "memberEn": "Tamura Hono",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0275
-    },
-    {
-     "id": 6514,
-     "color": "B",
-     "memberEn": "Endō Riko",
-     "title": "MV Addiction",
-     "cs": "Vo70%",
-     "sk": 0.0204
-    },
-    {
-     "id": 6515,
-     "color": "G",
-     "memberEn": "Kōsaka Marino",
-     "title": "MV Addiction",
-     "cs": "VoPe50%",
-     "sk": 0.034
-    },
-    {
-     "id": 6516,
-     "color": "Y",
-     "memberEn": "Taniguchi Airi",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6517,
-     "color": "R",
-     "memberEn": "Matsuda Rina",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6518,
-     "color": "Y",
-     "memberEn": "Murai Yū",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6519,
-     "color": "P",
-     "memberEn": "Ishimori Rika",
-     "title": "MV Addiction",
-     "cs": "Pe70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6520,
-     "color": "R",
-     "memberEn": "Odakura Reina",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0234
-    },
-    {
-     "id": 6521,
-     "color": "G",
-     "memberEn": "Ōzono Rei",
-     "title": "MV Addiction",
-     "cs": "Vo70%",
-     "sk": 0.0275
-    },
-    {
-     "id": 6522,
-     "color": "B",
-     "memberEn": "Yamashita Shizuki",
-     "title": "MV Addiction",
-     "cs": "Da70%",
-     "sk": 0.0057
-    }
-   ]
   }
  ]
 }
