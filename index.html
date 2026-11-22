@@ -298,6 +298,20 @@
     box-shadow: 0 0 0 4px rgba(255,217,125,0.16);
   }
   .report.hot .tick { color: #2f6f4f; }
+
+  .pill.busy, .report.working { position: relative; }
+  .report.muted.working, .report.muted.working .tick, .report.muted.working .rwait,
+  .pill.busy, .pill.busy .act { color: #ffd97d; }
+  .pill.busy::after, .report.working::after {
+    content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+    background: rgba(255,255,255,0.12); box-shadow: 0 0 12px 3px rgba(255,217,125,0.45);
+    opacity: 0; will-change: opacity; animation: db-breathe 2.4s ease-in-out infinite;
+  }
+  .report.hot.working::after { background: transparent; box-shadow: 0 0 14px 6px rgba(255,217,125,0.55); }
+  @keyframes db-breathe { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) {
+    .pill.busy::after, .report.working::after { animation: none; opacity: 0.6; }
+  }
   .report.hot .rlink { color: #2d2d42; }
   .report.hot .sep2 { opacity: 0.4; }
   .report.hot .rwait, .report.hot .rmiss { color: rgba(58,47,16,0.6); }
@@ -413,7 +427,7 @@
     <input type="file" id="hub-import-file" accept="application/json" style="display:none">
     <span class="save-note" id="hub-save-note">&nbsp;</span>
   </div>
-  <div class="page-version-badge">v18</div>
+  <div class="page-version-badge">v19</div>
 </header>
 
 <div class="corner-left" id="corner-left">
@@ -1270,10 +1284,12 @@
     var found = [];
     var notes = [];
     var hot = false;
+    var working = false;
     DB_REPORT_PAGES.forEach(function (id) {
       var r = reportState.pages[id];
       if (!r) return;
       if (r.status === 'pending') {
+        working = true;
         notes.push('<span class="rwait">checking ' + dbEsc(DB_REPORT_LABELS[id]) + '&hellip;</span>');
       } else if (r.status === 'missing') {
         notes.push('<span class="rmiss">' + dbEsc(DB_REPORT_LABELS[id]) + ' didn&rsquo;t report</span>');
@@ -1294,7 +1310,7 @@
       (found.length ? dot + found.join(', ') + ' &rarr;' : '') +
       (notes.length ? dot + notes.join(dot) : '');
     pillRow.innerHTML =
-      '<span class="report ' + (hot ? 'hot' : 'muted') + '">' + line +
+      '<span class="report ' + (hot ? 'hot' : 'muted') + (working ? ' working' : '') + '">' + line +
       '<button class="rx" type="button" id="db-report-x" aria-label="Dismiss">&times;</button></span>';
     document.getElementById('db-report-x').addEventListener('click', renderRestingPill);
     document.getElementById('db-report-info').addEventListener('click', openDbDialog);
