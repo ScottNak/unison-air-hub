@@ -81,6 +81,9 @@
   .owned-th, .owned-cell { min-width: 130px; }
 
   .sk-hint { font-size: 10.5px; color: #888; margin-left: 3px; white-space: nowrap; }
+  .plus-pill { display: inline-block; font-size: 10px; font-weight: 600; line-height: 1.3;
+    color: #888; background: #eee; padding: 0 6px; margin-left: 4px; border-radius: 999px;
+    white-space: nowrap; vertical-align: 1px; }
 
   .owned-tag, .owned-btn, .unown-btn, .upgrade-btn {
     display: inline-block; box-sizing: border-box; appearance: none; border: none;
@@ -358,7 +361,7 @@
 </style>
 </head>
 <body>
-  <div class="page-version-badge">v18</div>
+  <div class="page-version-badge">v19</div>
   <div class="wrap">
     <div class="panel">
       <div class="controls">
@@ -1146,13 +1149,20 @@ function render() {
     
     
     
-    const skHint = (row.plus && rowState(row) !== 'upgraded' && row.base.sk !== row.plus.sk)
+    
+    
+    
+    const canPlus = row.plus && rowState(row) !== 'upgraded';
+    const skHint = (canPlus && row.base.sk !== row.plus.sk)
       ? '<span class="sk-hint">&#8594; ' + skDisplay(row.plus.sk) + '</span>' : '';
+    const totHint = canPlus ? '<span class="sk-hint">&#8594; ' + row.plus.tot + '</span>' : '';
+    const plusBadge = canPlus
+      ? '<span class="plus-pill" title="SSR+ available: ' + esc(upgradeBonusText(row)) + '">&#8594; SSR+</span>' : '';
     tr.innerHTML =
       '<td><span class="color-chip" style="background:' + hex + '">' + c.color + '</span></td>' +
       '<td>' + esc(memberLabel(c.member)) + '</td>' +
-      '<td>' + esc(c.title) + '</td>' +
-      '<td>' + c.tot + '</td>' +
+      '<td>' + esc(c.title) + plusBadge + '</td>' +
+      '<td>' + c.tot + totHint + '</td>' +
       '<td>' + c.vo + '</td>' +
       '<td>' + c.da + '</td>' +
       '<td>' + c.pe + '</td>' +
