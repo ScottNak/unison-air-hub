@@ -1,6 +1,6 @@
 {
- "version": "db32-2026-11-21",
- "cardCount": 5748,
+ "version": "db33-2026-11-30",
+ "cardCount": 5749,
  "cards": [
   {
    "id": 1,
@@ -86220,6 +86220,21 @@
    "pe": 3906,
    "cs": "Da70%",
    "csBase": "Da70%",
+   "grad": false
+  },
+  {
+   "id": 6763,
+   "color": "Y",
+   "title": "HAPPY 20th BIRTHDAY",
+   "member": "佐藤愛桜",
+   "memberEn": "Sato Neo",
+   "tot": 11843,
+   "sk": 0.0368,
+   "vo": 3782,
+   "da": 3851,
+   "pe": 3780,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
    "grad": false
   }
  ]

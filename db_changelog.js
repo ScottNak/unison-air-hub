@@ -1,6 +1,25 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db33-2026-11-30",
+   "date": "2026-11-30",
+   "added": 1,
+   "cardCount": 5749,
+   "titles": [
+    "HAPPY 20th BIRTHDAY"
+   ],
+   "cards": [
+    {
+     "id": 6763,
+     "color": "Y",
+     "memberEn": "Sato Neo",
+     "title": "HAPPY 20th BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    }
+   ]
+  },
+  {
    "version": "db32-2026-11-21",
    "date": "2026-11-21",
    "added": 44,
@@ -2135,15 +2154,6 @@ window.UNIAIR_DB_CHANGELOG = {
    "titles": [],
    "cards": [],
    "note": "Haruyo marked as graduated"
-  },
-  {
-   "version": "db13-2026-08-30",
-   "date": "2026-08-30",
-   "added": 0,
-   "cardCount": 5508,
-   "titles": [],
-   "cards": [],
-   "note": "fixed 2 cards that still had all40% as center skill"
   }
  ]
 };
