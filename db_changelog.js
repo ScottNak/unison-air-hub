@@ -1,6 +1,242 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db34-2026-12-05",
+   "date": "2026-12-05",
+   "added": 28,
+   "cardCount": 5777,
+   "titles": [
+    "色とりどりの贈り物と秘めた想い",
+    "白銀の夜に温かな想いを包んで"
+   ],
+   "cards": [
+    {
+     "id": 6764,
+     "color": "G",
+     "memberEn": "Yamashita Shizuki",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "DaPe50%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6765,
+     "color": "B",
+     "memberEn": "Nakagawa Chihiro",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "DaPe50%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6766,
+     "color": "R",
+     "memberEn": "Yamada Momomi",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Da70%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6767,
+     "color": "Y",
+     "memberEn": "Onuma Akiho",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoPe50%",
+     "sk": 0.025
+    },
+    {
+     "id": 6768,
+     "color": "P",
+     "memberEn": "Fujiyoshi Karin",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0163
+    },
+    {
+     "id": 6769,
+     "color": "G",
+     "memberEn": "Taniguchi Airi",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Vo70%",
+     "sk": 0.0173
+    },
+    {
+     "id": 6770,
+     "color": "Y",
+     "memberEn": "Moriya Rena",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0078
+    },
+    {
+     "id": 6771,
+     "color": "P",
+     "memberEn": "Matsumoto Wako",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6772,
+     "color": "G",
+     "memberEn": "Sato Neo",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoDa50%",
+     "sk": 0.034
+    },
+    {
+     "id": 6773,
+     "color": "R",
+     "memberEn": "Endo Hikari",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "ALL45%",
+     "sk": 0.0334
+    },
+    {
+     "id": 6774,
+     "color": "G",
+     "memberEn": "Yamasaki Ten",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "DaPe50%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6775,
+     "color": "B",
+     "memberEn": "Endo Riko",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "DaPe50%",
+     "sk": 0.0246
+    },
+    {
+     "id": 6776,
+     "color": "Y",
+     "memberEn": "Nakashima Yuzuki",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0173
+    },
+    {
+     "id": 6777,
+     "color": "P",
+     "memberEn": "Kojima Nagisa",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0067
+    },
+    {
+     "id": 6778,
+     "color": "R",
+     "memberEn": "Mukai Itoha",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6779,
+     "color": "Y",
+     "memberEn": "Fujishima Kaho",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe85%",
+     "sk": 0.034
+    },
+    {
+     "id": 6780,
+     "color": "G",
+     "memberEn": "Takai Rika",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Da85%",
+     "sk": 0.0334
+    },
+    {
+     "id": 6781,
+     "color": "R",
+     "memberEn": "Ota Mizuki",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "DaPe50%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6782,
+     "color": "P",
+     "memberEn": "Ishizuka Tamaki",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6783,
+     "color": "G",
+     "memberEn": "Matsuo Sakura",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.0173
+    },
+    {
+     "id": 6784,
+     "color": "B",
+     "memberEn": "Tsurusaki Niko",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.0067
+    },
+    {
+     "id": 6785,
+     "color": "Y",
+     "memberEn": "Watanabe Rina",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6786,
+     "color": "R",
+     "memberEn": "Shogenji Yoko",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "DaPe50%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6787,
+     "color": "P",
+     "memberEn": "Miyachi Sumire",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "ALL45%",
+     "sk": 0.034
+    },
+    {
+     "id": 6788,
+     "color": "G",
+     "memberEn": "Hiraoka Mitsuki",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Da70%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6789,
+     "color": "B",
+     "memberEn": "Shimoda Izuki",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6790,
+     "color": "Y",
+     "memberEn": "Katayama Saki",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.0173
+    },
+    {
+     "id": 6791,
+     "color": "B",
+     "memberEn": "Kanemura Miku",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Da70%",
+     "sk": 0.0067
+    }
+   ]
+  },
+  {
    "version": "db33-2026-11-30",
    "date": "2026-11-30",
    "added": 1,
@@ -2145,15 +2381,6 @@ window.UNIAIR_DB_CHANGELOG = {
      "sk": 0.0055
     }
    ]
-  },
-  {
-   "version": "db14-2026-09-07",
-   "date": "2026-09-07",
-   "added": 0,
-   "cardCount": 5508,
-   "titles": [],
-   "cards": [],
-   "note": "Haruyo marked as graduated"
   }
  ]
 };
