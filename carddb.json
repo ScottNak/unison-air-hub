@@ -1,6 +1,6 @@
 {
- "version": "db34-2026-12-05",
- "cardCount": 5777,
+ "version": "db35-2026-12-09",
+ "cardCount": 5779,
  "cards": [
   {
    "id": 1,
@@ -86655,6 +86655,36 @@
    "pe": 3811,
    "cs": "Da70%",
    "csBase": "Da70%",
+   "grad": false
+  },
+  {
+   "id": 6792,
+   "color": "B",
+   "title": "HAPPY 20th BIRTHDAY",
+   "member": "大田美月",
+   "memberEn": "Ota Mizuki",
+   "tot": 11849,
+   "sk": 0.0368,
+   "vo": 3782,
+   "da": 3857,
+   "pe": 3780,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
+   "grad": false
+  },
+  {
+   "id": 6793,
+   "color": "G",
+   "title": "HAPPY 20th BIRTHDAY",
+   "member": "的野美青",
+   "memberEn": "Matono Mio",
+   "tot": 11849,
+   "sk": 0.0368,
+   "vo": 3781,
+   "da": 3858,
+   "pe": 3780,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
    "grad": false
   }
  ]

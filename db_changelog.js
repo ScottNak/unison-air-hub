@@ -1,6 +1,33 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db35-2026-12-09",
+   "date": "2026-12-09",
+   "added": 2,
+   "cardCount": 5779,
+   "titles": [
+    "HAPPY 20th BIRTHDAY"
+   ],
+   "cards": [
+    {
+     "id": 6792,
+     "color": "B",
+     "memberEn": "Ota Mizuki",
+     "title": "HAPPY 20th BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6793,
+     "color": "G",
+     "memberEn": "Matono Mio",
+     "title": "HAPPY 20th BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    }
+   ]
+  },
+  {
    "version": "db34-2026-12-05",
    "date": "2026-12-05",
    "added": 28,
@@ -2015,372 +2042,6 @@ window.UNIAIR_DB_CHANGELOG = {
    "titles": [],
    "cards": [],
    "note": "fix 高井俐香's 19th and 山田桃実's 18th stats"
-  },
-  {
-   "version": "db15-2026-09-07",
-   "date": "2026-09-07",
-   "added": 44,
-   "cardCount": 5552,
-   "titles": [
-    "自業自得+",
-    "愛し合いなさい+",
-    "絶対的第六感+",
-    "君を覚えてない+"
-   ],
-   "cards": [
-    {
-     "id": 6523,
-     "color": "R",
-     "memberEn": "Yamashita Shizuki",
-     "title": "自業自得+",
-     "cs": "Da85%",
-     "sk": 0.0372
-    },
-    {
-     "id": 6524,
-     "color": "Y",
-     "memberEn": "Morita Hikaru",
-     "title": "自業自得+",
-     "cs": "Pe70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6525,
-     "color": "B",
-     "memberEn": "Inoue Rina",
-     "title": "自業自得+",
-     "cs": "Vo70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6526,
-     "color": "G",
-     "memberEn": "Taniguchi Airi",
-     "title": "自業自得+",
-     "cs": "Da70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6527,
-     "color": "Y",
-     "memberEn": "Fujiyoshi Karin",
-     "title": "自業自得+",
-     "cs": "Vo70%+仕上がり度50%",
-     "sk": 0.0067
-    },
-    {
-     "id": 6528,
-     "color": "B",
-     "memberEn": "Nakashima Yuzuki",
-     "title": "自業自得+",
-     "cs": "Pe70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6529,
-     "color": "P",
-     "memberEn": "Matsuda Rina",
-     "title": "自業自得+",
-     "cs": "Vo70%",
-     "sk": 0.003
-    },
-    {
-     "id": 6530,
-     "color": "Y",
-     "memberEn": "Tamura Hono",
-     "title": "自業自得+",
-     "cs": "ALL45%",
-     "sk": 0.034
-    },
-    {
-     "id": 6531,
-     "color": "P",
-     "memberEn": "Murayama Miu",
-     "title": "自業自得+",
-     "cs": "VoPe50%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6532,
-     "color": "G",
-     "memberEn": "Matono Mio",
-     "title": "自業自得+",
-     "cs": "Pe70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6533,
-     "color": "R",
-     "memberEn": "Moriya Rena",
-     "title": "自業自得+",
-     "cs": "Vo70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6534,
-     "color": "B",
-     "memberEn": "Murai Yū",
-     "title": "自業自得+",
-     "cs": "Da70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6535,
-     "color": "R",
-     "memberEn": "Ōzono Rei",
-     "title": "自業自得+",
-     "cs": "Da70%",
-     "sk": 0.0052
-    },
-    {
-     "id": 6536,
-     "color": "G",
-     "memberEn": "Yamasaki Ten",
-     "title": "自業自得+",
-     "cs": "Vo70%",
-     "sk": 0.0245
-    },
-    {
-     "id": 6537,
-     "color": "G",
-     "memberEn": "Ishimori Rika",
-     "title": "愛し合いなさい+",
-     "cs": "VoDa50%",
-     "sk": 0.0372
-    },
-    {
-     "id": 6538,
-     "color": "P",
-     "memberEn": "Endō Hikari",
-     "title": "愛し合いなさい+",
-     "cs": "スキル発動率2.25倍",
-     "sk": 0.0234
-    },
-    {
-     "id": 6539,
-     "color": "P",
-     "memberEn": "Endō Riko",
-     "title": "愛し合いなさい+",
-     "cs": "Pe70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6540,
-     "color": "B",
-     "memberEn": "Ōnuma Akiho",
-     "title": "愛し合いなさい+",
-     "cs": "Vo85%",
-     "sk": 0.034
-    },
-    {
-     "id": 6541,
-     "color": "R",
-     "memberEn": "Odakura Reina",
-     "title": "愛し合いなさい+",
-     "cs": "DaPe50%",
-     "sk": 0.0201
-    },
-    {
-     "id": 6542,
-     "color": "G",
-     "memberEn": "Kōsaka Marino",
-     "title": "愛し合いなさい+",
-     "cs": "ALL35%",
-     "sk": 0.025
-    },
-    {
-     "id": 6543,
-     "color": "Y",
-     "memberEn": "Kojima Nagisa",
-     "title": "愛し合いなさい+",
-     "cs": "Da70%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6544,
-     "color": "Y",
-     "memberEn": "Takemoto Yui",
-     "title": "愛し合いなさい+",
-     "cs": "Vo70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6545,
-     "color": "R",
-     "memberEn": "Masumoto Kira",
-     "title": "愛し合いなさい+",
-     "cs": "Pe70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6546,
-     "color": "B",
-     "memberEn": "Mukai Itoha",
-     "title": "愛し合いなさい+",
-     "cs": "Vo70%",
-     "sk": 0.0222
-    },
-    {
-     "id": 6547,
-     "color": "B",
-     "memberEn": "Fujishima Kaho",
-     "title": "絶対的第六感+",
-     "cs": "Pe85%",
-     "sk": 0.0372
-    },
-    {
-     "id": 6548,
-     "color": "G",
-     "memberEn": "Konishi Nanami",
-     "title": "絶対的第六感+",
-     "cs": "Vo70%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6549,
-     "color": "P",
-     "memberEn": "Matsuda Konoka",
-     "title": "絶対的第六感+",
-     "cs": "Da70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6550,
-     "color": "Y",
-     "memberEn": "Kosaka Nao",
-     "title": "絶対的第六感+",
-     "cs": "Pe70%",
-     "sk": 0.0222
-    },
-    {
-     "id": 6551,
-     "color": "R",
-     "memberEn": "Tomita Suzuka",
-     "title": "絶対的第六感+",
-     "cs": "Da70%+仕上がり度50%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6552,
-     "color": "G",
-     "memberEn": "Kawata Hina",
-     "title": "絶対的第六感+",
-     "cs": "ALL45%",
-     "sk": 0.034
-    },
-    {
-     "id": 6553,
-     "color": "R",
-     "memberEn": "Shōgenji Yōko",
-     "title": "絶対的第六感+",
-     "cs": "VoDa50%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6554,
-     "color": "Y",
-     "memberEn": "Takahashi Mikuni",
-     "title": "絶対的第六感+",
-     "cs": "Da70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6555,
-     "color": "P",
-     "memberEn": "Kamimura Hinano",
-     "title": "絶対的第六感+",
-     "cs": "Pe70%",
-     "sk": 0.0201
-    },
-    {
-     "id": 6556,
-     "color": "B",
-     "memberEn": "Kanemura Miku",
-     "title": "絶対的第六感+",
-     "cs": "Vo70%",
-     "sk": 0.0143
-    },
-    {
-     "id": 6557,
-     "color": "P",
-     "memberEn": "Miyachi Sumire",
-     "title": "君を覚えてない+",
-     "cs": "DaPe50%",
-     "sk": 0.0372
-    },
-    {
-     "id": 6558,
-     "color": "Y",
-     "memberEn": "Takeuchi Kirari",
-     "title": "君を覚えてない+",
-     "cs": "Vo70%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6559,
-     "color": "R",
-     "memberEn": "Watanabe Rina",
-     "title": "君を覚えてない+",
-     "cs": "Pe70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6560,
-     "color": "B",
-     "memberEn": "Shimizu Rio",
-     "title": "君を覚えてない+",
-     "cs": "Da70%",
-     "sk": 0.0201
-    },
-    {
-     "id": 6561,
-     "color": "G",
-     "memberEn": "Morimoto Marie",
-     "title": "君を覚えてない+",
-     "cs": "スキル発動率2.25倍",
-     "sk": 0.0234
-    },
-    {
-     "id": 6562,
-     "color": "R",
-     "memberEn": "Hiraoka Mitsuki",
-     "title": "君を覚えてない+",
-     "cs": "Vo85%",
-     "sk": 0.034
-    },
-    {
-     "id": 6563,
-     "color": "B",
-     "memberEn": "Yamashita Haruka",
-     "title": "君を覚えてない+",
-     "cs": "ALL35%",
-     "sk": 0.025
-    },
-    {
-     "id": 6564,
-     "color": "P",
-     "memberEn": "Ishizuka Tamaki",
-     "title": "君を覚えてない+",
-     "cs": "Da70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6565,
-     "color": "G",
-     "memberEn": "Yamaguchi Haruyo",
-     "title": "君を覚えてない+",
-     "cs": "VoPe50%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6566,
-     "color": "Y",
-     "memberEn": "Hirao Honoka",
-     "title": "君を覚えてない+",
-     "cs": "Pe70%",
-     "sk": 0.0055
-    }
-   ]
   }
  ]
 };
