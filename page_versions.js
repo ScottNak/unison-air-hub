@@ -1,5 +1,5 @@
 window.UNIAIR_PAGE_VERSIONS = {
-  "catalog": "v19",
+  "catalog": "v20",
   "songs": "v11",
   "kizuna": "v7",
   "bestteams": "v31",
