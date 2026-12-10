@@ -236,7 +236,7 @@
   
   .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
   .utility-row { justify-content: space-between; margin-top: -2px; }
-  .utility-row-right { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .utility-row-right { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-left: auto; }
   
   .utility-row-right .save-note { margin: 0; min-height: 0; text-align: right; }
   .reset-link {
@@ -422,7 +422,7 @@
 </style>
 </head>
 <body>
-  <div class="page-version-badge">v11</div>
+  <div class="page-version-badge">v12</div>
   <div class="wrap">
     
     <div class="section-card">
@@ -437,7 +437,7 @@
         <p class="view-hint" data-view-hint="tiles">Change to 'Show Incomplete' mode to only show members you have a card for and not yet finished (excludes coaching)</p>
         <p class="view-hint" data-view-hint="grid" hidden>Left-click a cell to add 100 disco pts, right-click to subtract 100. Both wrap around, so right-clicking a 0 cell jumps straight to 500!</p>
         <div class="utility-row-right">
-          <p class="save-note" id="disco-save-note">&nbsp;</p>
+          <p class="save-note" id="disco-last-change">&nbsp;</p>
         </div>
       </div>
 
@@ -13241,53 +13241,6 @@ document.querySelectorAll('.dm-name[data-name-jp]').forEach(function (el) {
 </script>
 <script>
 (function() {
-  var CATALOG_OWNED_KEY = 'uniair_public_owned';
-  var ownedSet = {};
-  try { ownedSet = JSON.parse(localStorage.getItem(CATALOG_OWNED_KEY) || '{}'); } catch (e) {}
-
-  function hasCard(el) {
-    return !!(ownedSet[el.dataset.baseId] || ownedSet[el.dataset.plusId]);
-  }
-
-  document.querySelectorAll('td.grid-cell-owned:not(.grid-cell-coached)').forEach(function(cell) {
-    if (!hasCard(cell)) {
-      cell.classList.remove('grid-cell-owned');
-      cell.classList.add('grid-cell-unowned');
-      cell.textContent = '\u00d7';
-    }
-  });
-
-  document.querySelectorAll('.dm-row:not(.dm-row-coached)').forEach(function(row) {
-    if (!hasCard(row)) {
-      row.classList.add('dm-row-unowned');
-    }
-  });
-})();
-</script>
-<script>
-(function() {
-  document.querySelectorAll('table.disco-grid-flip tbody tr').forEach(function(tr) {
-    var countCell = tr.querySelector('.gf-count-col');
-    if (!countCell) return;
-    var total = parseInt(countCell.dataset.songCountTotal, 10) || 0;
-    var owned = tr.querySelectorAll('td.grid-cell-owned:not(.grid-cell-coached)').length;
-    countCell.textContent = owned + '/' + total;
-  });
-  document.querySelectorAll('table.disco-grid-flip').forEach(function(table) {
-    var rows = table.querySelectorAll('tbody tr');
-    table.querySelectorAll('thead th.gf-member-count').forEach(function(th, i) {
-      var owned = 0;
-      rows.forEach(function(tr) {
-        var td = tr.cells[i + 2];
-        if (td && td.classList.contains('grid-cell-owned') && !td.classList.contains('grid-cell-coached')) owned++;
-      });
-      th.textContent = owned + '/' + th.dataset.memberCountTotal;
-    });
-  });
-})();
-</script>
-<script>
-(function() {
   var OWN_KEY = 'uniair_public_song_overview_overrides_v1';
   var FOREIGN_KEY = 'uniair_public_song_overview_foreign_v1';
   var noteEl = document.getElementById('disco-save-note');
@@ -13618,19 +13571,94 @@ document.querySelectorAll('.dm-name[data-name-jp]').forEach(function (el) {
     });
   }
 
+  var ownedRaw = null;
+
+  function syncOwned() {
+    var raw = null, owned = {};
+    try { raw = localStorage.getItem('uniair_public_owned'); } catch (e) {}
+    raw = raw || '{}';
+    if (raw === ownedRaw) return;
+    ownedRaw = raw;
+    try { owned = JSON.parse(raw) || {}; } catch (e) {}
+
+    Object.keys(pairs).forEach(function(key) {
+      var p = pairs[key];
+      var ids = (p.dmRow || p.gridCell).dataset;
+      if (!ids.baseId) return;
+      var has = !!(owned[ids.baseId] || owned[ids.plusId]);
+      if (p.dmRow) p.dmRow.classList.toggle('dm-row-unowned', !has);
+      if (!p.gridCell) return;
+      if (!has) {
+        p.gridCell.className = 'grid-cell grid-cell-unowned';
+        p.gridCell.textContent = '\u00d7';
+        p.gridCell.dataset.level = 0;
+      } else if (p.gridCell.classList.contains('grid-cell-unowned')) {
+        refreshPair(key);
+      }
+    });
+    document.dispatchEvent(new Event('uniair-owned-synced'));
+  }
+
+  ['click', 'contextmenu'].forEach(function(type) {
+    document.addEventListener(type, function(e) {
+      if (e.target.closest('.grid-cell-unowned')) e.stopPropagation();
+    }, true);
+  });
+
+  syncOwned();
+
+  var LAST_CHANGE_KEY = 'uniair_public_song_overview_last_change_v1';
+  var LAST_CHANGE_SV = 1;
+
+  function renderLastChange() {
+    var r = null;
+    try { r = JSON.parse(localStorage.getItem(LAST_CHANGE_KEY)); } catch (e) {}
+    document.getElementById('disco-last-change').textContent = (r && r.sv === LAST_CHANGE_SV)
+      ? 'Last changed: ' + r.song + ' - ' + uniairName(r.member) + '\u2002' + r.from + ' \u2192 ' + r.to
+        + (r.imported ? ' (may be inaccurate due to import)' : '')
+      : '\u00a0';
+  }
+
+  var applyLevel = setLevel;
+  setLevel = function(key, level) {
+    var from = currentLevel(key);
+    applyLevel(key, level);
+    var d = (pairs[key].dmRow || pairs[key].gridCell).dataset;
+    try {
+      localStorage.setItem(LAST_CHANGE_KEY, JSON.stringify(
+        {sv: LAST_CHANGE_SV, song: d.song, member: d.member, from: from, to: level}));
+    } catch (e) {}
+    renderLastChange();
+  };
+
+  function flagLastChangeImported() {
+    try {
+      var r = JSON.parse(localStorage.getItem(LAST_CHANGE_KEY));
+      if (!r) return;
+      r.imported = true;
+      localStorage.setItem(LAST_CHANGE_KEY, JSON.stringify(r));
+    } catch (e) {}
+    renderLastChange();
+  }
+
+  renderLastChange();
+
   window.addEventListener('message', function(e) {
     var msg = e.data;
     if (!msg || typeof msg !== 'object') return;
-    if (msg.type === 'uniair-request-snapshot') {
+    if (msg.type === 'uniair-tab-active') {
+      syncOwned();
+    } else if (msg.type === 'uniair-request-snapshot') {
       e.source.postMessage({ type: 'uniair-snapshot', id: msg.id, discography: buildSnapshot().discography }, '*');
     } else if (msg.type === 'uniair-import-data') {
       var data = msg.data || {};
-      var changed = 0;
+      var changed = 0, levelMoved = false;
       if (data.discography) {
         for (var k in data.discography) {
           var v = parseInt(data.discography[k], 10);
           if (isNaN(v)) continue;
           if (overrides[k] !== v) changed++;
+          if (currentLevel(k) !== v) levelMoved = true;
           overrides[k] = v;
         }
         if (changed) {
@@ -13640,11 +13668,40 @@ document.querySelectorAll('.dm-name[data-name-jp]').forEach(function (el) {
             refreshPair(key);
           });
           Object.keys(rowTotals).forEach(refreshRowTotal);
+          ownedRaw = null;
+          syncOwned();
+          if (levelMoved) flagLastChangeImported();
         }
       }
       e.source.postMessage({ type: 'uniair-import-ack', id: msg.id, page: 'song_overview', changed: changed }, '*');
     }
   });
+})();
+</script>
+<script>
+(function() {
+  function refresh() {
+    document.querySelectorAll('table.disco-grid-flip tbody tr').forEach(function(tr) {
+      var countCell = tr.querySelector('.gf-count-col');
+      if (!countCell) return;
+      var total = parseInt(countCell.dataset.songCountTotal, 10) || 0;
+      var owned = tr.querySelectorAll('td.grid-cell-owned:not(.grid-cell-coached)').length;
+      countCell.textContent = owned + '/' + total;
+    });
+    document.querySelectorAll('table.disco-grid-flip').forEach(function(table) {
+      var rows = table.querySelectorAll('tbody tr');
+      table.querySelectorAll('thead th.gf-member-count').forEach(function(th, i) {
+        var owned = 0;
+        rows.forEach(function(tr) {
+          var td = tr.cells[i + 2];
+          if (td && td.classList.contains('grid-cell-owned') && !td.classList.contains('grid-cell-coached')) owned++;
+        });
+        th.textContent = owned + '/' + th.dataset.memberCountTotal;
+      });
+    });
+  }
+  refresh();
+  document.addEventListener('uniair-owned-synced', refresh);
 })();
 </script>
 <script>
@@ -13751,6 +13808,7 @@ document.querySelectorAll('.dm-name[data-name-jp]').forEach(function (el) {
   document.querySelectorAll('.dm-list').forEach(function(list) {
     observer.observe(list, { characterData: true, childList: true, subtree: true });
   });
+  document.addEventListener('uniair-owned-synced', refreshSongCounts);
 })();
 </script>
 <script>
@@ -13796,9 +13854,11 @@ document.querySelectorAll('.dm-name[data-name-jp]').forEach(function (el) {
       cornerTotal.textContent = sum;
     }
 
-    tbody.addEventListener('click', function() {
+    function refreshMemberTotal() {
       if (lastIdx >= 0) showMemberTotal(lastIdx);
-    });
+    }
+    tbody.addEventListener('click', refreshMemberTotal);
+    document.addEventListener('uniair-owned-synced', refreshMemberTotal);
 
     tbody.addEventListener('mouseover', function(e) {
       var td = e.target.closest('td');

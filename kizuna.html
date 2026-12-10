@@ -156,7 +156,7 @@
 </style>
 </head>
 <body>
-<div class="page-version-badge">v7</div>
+<div class="page-version-badge">v8</div>
 <div class="wrap">
   <div class="group-tab-bar" id="group-tab-bar"></div>
   <div id="groups"></div>
@@ -186,6 +186,25 @@ function ownedCount(name) {
     if (ownedSet[ids[i]]) n++;
   }
   return n;
+}
+
+function refreshOwnChip(chip, name) {
+  var owned = ownedCount(name);
+  chip.classList.toggle('zero', owned === 0);
+  chip.querySelector('span').textContent = owned;
+  chip.title = owned + ' of ' + uniairName(name) + "'s cards owned - click to open "
+    + 'the Card Database filtered to her';
+  chip.setAttribute('aria-label', owned + ' cards owned for ' + uniairName(name)
+    + '; open the Card Database filtered to her');
+}
+
+
+
+function syncOwned() {
+  ownedSet = loadOwnedSet();
+  document.querySelectorAll('.tile').forEach(function(tile) {
+    refreshOwnChip(tile.querySelector('.own-chip'), tile.dataset.name);
+  });
 }
 
 function loadOverrides() {
@@ -345,15 +364,11 @@ GROUP_ORDER.forEach(function(groupName, idx) {
     
     
     
-    var owned = ownedCount(m.name);
     var ownChip = document.createElement('button');
     ownChip.type = 'button';
-    ownChip.className = 'own-chip' + (owned === 0 ? ' zero' : '');
-    ownChip.innerHTML = CARD_STACK_ICON + '<span>' + owned + '</span>';
-    ownChip.title = owned + ' of ' + uniairName(m.name) + "'s cards owned - click to open "
-      + 'the Card Database filtered to her';
-    ownChip.setAttribute('aria-label', owned + ' cards owned for ' + uniairName(m.name)
-      + '; open the Card Database filtered to her');
+    ownChip.className = 'own-chip';
+    ownChip.innerHTML = CARD_STACK_ICON + '<span></span>';
+    refreshOwnChip(ownChip, m.name);
     
     
     
@@ -523,7 +538,9 @@ function applyBondImport(data) {
 window.addEventListener('message', function(e) {
   var msg = e.data;
   if (!msg || typeof msg !== 'object') return;
-  if (msg.type === 'uniair-request-snapshot') {
+  if (msg.type === 'uniair-tab-active') {
+    syncOwned();
+  } else if (msg.type === 'uniair-request-snapshot') {
     e.source.postMessage({ type: 'uniair-snapshot', id: msg.id, bond: buildBondSnapshot() }, '*');
   } else if (msg.type === 'uniair-import-data') {
     var changed = applyBondImport(msg.data || {});

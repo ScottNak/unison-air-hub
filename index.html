@@ -403,7 +403,7 @@
 </head>
 <body>
 <div class="notice-banner" id="notice-banner" role="status">
-  <div class="notice-text">New Discovery tab added. All team building options not for your best team have been moved here.</div>
+  <div class="notice-text">Performance improvement added to Card DB table. Disco &amp; Kizuna pages no longer need refreshing after adding new owned cards</div>
   <button type="button" class="notice-close" id="notice-close" aria-label="Close">&#10005;</button>
 </div>
 <header>
@@ -427,7 +427,7 @@
     <input type="file" id="hub-import-file" accept="application/json" style="display:none">
     <span class="save-note" id="hub-save-note">&nbsp;</span>
   </div>
-  <div class="page-version-badge">v19</div>
+  <div class="page-version-badge">v20</div>
 </header>
 
 <div class="corner-left" id="corner-left">
@@ -436,7 +436,7 @@
 </div>
 <script>
 (function () {
-  var KEY = 'uniair_hub_notice_discovery_2026_10';
+  var KEY = 'uniair_hub_notice_no_refresh_2026_12';
   var el = document.getElementById('notice-banner');
   var closed = false;
   try { closed = localStorage.getItem(KEY) === '1'; } catch (e) { }
