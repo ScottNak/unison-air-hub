@@ -1,6 +1,34 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db36-2026-12-12",
+   "date": "2026-12-12",
+   "added": 2,
+   "cardCount": 5781,
+   "titles": [
+    "色とりどりの贈り物と秘めた想い",
+    "白銀の夜に温かな想いを包んで"
+   ],
+   "cards": [
+    {
+     "id": 6794,
+     "color": "G",
+     "memberEn": "Matsuda Rina",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Vo85%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6795,
+     "color": "B",
+     "memberEn": "Morimoto Marie",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "VoPe50%",
+     "sk": 0.0349
+    }
+   ]
+  },
+  {
    "version": "db35-2026-12-09",
    "date": "2026-12-09",
    "added": 2,
@@ -2033,15 +2061,6 @@ window.UNIAIR_DB_CHANGELOG = {
     }
    ],
    "note": "Birthday Cards"
-  },
-  {
-   "version": "db16-2026-09-10",
-   "date": "2026-09-10",
-   "added": 0,
-   "cardCount": 5552,
-   "titles": [],
-   "cards": [],
-   "note": "fix 高井俐香's 19th and 山田桃実's 18th stats"
   }
  ]
 };

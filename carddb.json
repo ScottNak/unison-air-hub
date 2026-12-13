@@ -1,6 +1,6 @@
 {
- "version": "db35-2026-12-09",
- "cardCount": 5779,
+ "version": "db36-2026-12-12",
+ "cardCount": 5781,
  "cards": [
   {
    "id": 1,
@@ -86685,6 +86685,36 @@
    "pe": 3780,
    "cs": "ALL35%",
    "csBase": "ALL35%",
+   "grad": false
+  },
+  {
+   "id": 6794,
+   "color": "G",
+   "title": "色とりどりの贈り物と秘めた想い",
+   "member": "松田里奈",
+   "memberEn": "Matsuda Rina",
+   "tot": 12853,
+   "sk": 0.0349,
+   "vo": 6728,
+   "da": 2896,
+   "pe": 2799,
+   "cs": "Vo85%",
+   "csBase": "Vo85%",
+   "grad": false
+  },
+  {
+   "id": 6795,
+   "color": "B",
+   "title": "白銀の夜に温かな想いを包んで",
+   "member": "森本茉莉",
+   "memberEn": "Morimoto Marie",
+   "tot": 12873,
+   "sk": 0.0349,
+   "vo": 5130,
+   "da": 2224,
+   "pe": 5089,
+   "cs": "VoPe50%",
+   "csBase": "VoPe50%",
    "grad": false
   }
  ]
