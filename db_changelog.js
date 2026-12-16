@@ -1,6 +1,19 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db38-2026-12-16",
+   "date": "2026-12-16",
+   "added": 0,
+   "cardCount": 5807,
+   "titles": [],
+   "cards": [],
+   "note": "Matsuda Rina and Morimoto Marie marked as graduated",
+   "graduated": [
+    "Morimoto Marie",
+    "Matsuda Rina"
+   ]
+  },
+  {
    "version": "db37-2026-12-15",
    "date": "2026-12-15",
    "added": 26,
@@ -2182,15 +2195,6 @@ window.UNIAIR_DB_CHANGELOG = {
    "titles": [],
    "cards": [],
    "note": "Updated english text of member names"
-  },
-  {
-   "version": "db18-2026-09-21",
-   "date": "2026-09-21",
-   "added": 0,
-   "cardCount": 5562,
-   "titles": [],
-   "cards": [],
-   "note": "Fixed cards with incorrect stats"
   }
  ]
 };

@@ -98,10 +98,10 @@ window.UNIAIR_MEMBER_PROFILES = {
     "kana": "まつだ りな",
     "birthday": "1999-10-13",
     "group": "S",
-    "graduated": false,
+    "graduated": true,
     "gen": 2,
-    "order": 11,
-    "id": "S0211"
+    "order": 10,
+    "id": "S9210"
   },
   "森田ひかる": {
     "english": {
@@ -672,8 +672,8 @@ window.UNIAIR_MEMBER_PROFILES = {
     "group": "S",
     "graduated": true,
     "gen": 2,
-    "order": 10,
-    "id": "S9210"
+    "order": 11,
+    "id": "S9211"
   },
   "金村美玖": {
     "english": {
@@ -735,10 +735,10 @@ window.UNIAIR_MEMBER_PROFILES = {
     "kana": "もりもと まりぃ",
     "birthday": "2004-02-23",
     "group": "H",
-    "graduated": false,
+    "graduated": true,
     "gen": 3,
     "order": 3,
-    "id": "H0303"
+    "id": "H9303"
   },
   "山口陽世": {
     "english": {

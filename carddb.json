@@ -1,5 +1,5 @@
 {
- "version": "db37-2026-12-15",
+ "version": "db38-2026-12-16",
  "cardCount": 5807,
  "cards": [
   {
@@ -345,7 +345,7 @@
    "pe": 3552,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 24,
@@ -735,7 +735,7 @@
    "pe": 4302,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 50,
@@ -1785,7 +1785,7 @@
    "pe": 2901,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 120,
@@ -2370,7 +2370,7 @@
    "pe": 3198,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 159,
@@ -2745,7 +2745,7 @@
    "pe": 3948,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 184,
@@ -3735,7 +3735,7 @@
    "pe": 4572,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 250,
@@ -4110,7 +4110,7 @@
    "pe": 5322,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 275,
@@ -5190,7 +5190,7 @@
    "pe": 4008,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 347,
@@ -5805,7 +5805,7 @@
    "pe": 3409,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 388,
@@ -6150,7 +6150,7 @@
    "pe": 4159,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 411,
@@ -7050,7 +7050,7 @@
    "pe": 3172,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 471,
@@ -7620,7 +7620,7 @@
    "pe": 3893,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 509,
@@ -8085,7 +8085,7 @@
    "pe": 4007,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 540,
@@ -8415,7 +8415,7 @@
    "pe": 4757,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 562,
@@ -9345,7 +9345,7 @@
    "pe": 3777,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 624,
@@ -9810,7 +9810,7 @@
    "pe": 3341,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 655,
@@ -10050,7 +10050,7 @@
    "pe": 3019,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 671,
@@ -10380,7 +10380,7 @@
    "pe": 3769,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 693,
@@ -11355,7 +11355,7 @@
    "pe": 3150,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 758,
@@ -11805,7 +11805,7 @@
    "pe": 2598,
    "cs": "VoDa50%",
    "csBase": "VoDa50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 788,
@@ -13110,7 +13110,7 @@
    "pe": 3129,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 875,
@@ -13500,7 +13500,7 @@
    "pe": 3879,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 901,
@@ -13935,7 +13935,7 @@
    "pe": 3081,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 930,
@@ -14265,7 +14265,7 @@
    "pe": 3831,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 952,
@@ -14385,7 +14385,7 @@
    "pe": 4581,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 960,
@@ -14790,7 +14790,7 @@
    "pe": 4059,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 987,
@@ -15210,7 +15210,7 @@
    "pe": 2975,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1015,
@@ -15780,7 +15780,7 @@
    "pe": 3151,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1053,
@@ -15855,7 +15855,7 @@
    "pe": 2537,
    "cs": "Da90%",
    "csBase": "Da90%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1058,
@@ -16245,7 +16245,7 @@
    "pe": 3093,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1084,
@@ -16500,7 +16500,7 @@
    "pe": 4128,
    "cs": "DaPe50%",
    "csBase": "DaPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1101,
@@ -16695,7 +16695,7 @@
    "pe": 3179,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1114,
@@ -17085,7 +17085,7 @@
    "pe": 3929,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1140,
@@ -17670,7 +17670,7 @@
    "pe": 3832,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1179,
@@ -17970,7 +17970,7 @@
    "pe": 4582,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1199,
@@ -18330,7 +18330,7 @@
    "pe": 3053,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1223,
@@ -18705,7 +18705,7 @@
    "pe": 2352,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1248,
@@ -19200,7 +19200,7 @@
    "pe": 3874,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1281,
@@ -19575,7 +19575,7 @@
    "pe": 4624,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1306,
@@ -20085,7 +20085,7 @@
    "pe": 3401,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1340,
@@ -20400,7 +20400,7 @@
    "pe": 4151,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1361,
@@ -20745,7 +20745,7 @@
    "pe": 3205,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1384,
@@ -21045,7 +21045,7 @@
    "pe": 2293,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1404,
@@ -21270,7 +21270,7 @@
    "pe": 2340,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1419,
@@ -21675,7 +21675,7 @@
    "pe": 4346,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1446,
@@ -22125,7 +22125,7 @@
    "pe": 2405,
    "cs": "Da90%",
    "csBase": "Da90%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1476,
@@ -22350,7 +22350,7 @@
    "pe": 3407,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1491,
@@ -22695,7 +22695,7 @@
    "pe": 4157,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1514,
@@ -23085,7 +23085,7 @@
    "pe": 2983,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1540,
@@ -23415,7 +23415,7 @@
    "pe": 3733,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1562,
@@ -23745,7 +23745,7 @@
    "pe": 3893,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1584,
@@ -24000,7 +24000,7 @@
    "pe": 3919,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1601,
@@ -24420,7 +24420,7 @@
    "pe": 3499,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1629,
@@ -24735,7 +24735,7 @@
    "pe": 2330,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1650,
@@ -25380,7 +25380,7 @@
    "pe": 1898,
    "cs": "VoDa50%",
    "csBase": "VoDa50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1693,
@@ -25755,7 +25755,7 @@
    "pe": 2648,
    "cs": "VoDa50%",
    "csBase": "VoDa50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1718,
@@ -26235,7 +26235,7 @@
    "pe": 5859,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1750,
@@ -26550,7 +26550,7 @@
    "pe": 6609,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1771,
@@ -26835,7 +26835,7 @@
    "pe": 4275,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1790,
@@ -26970,7 +26970,7 @@
    "pe": 3480,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1799,
@@ -27315,7 +27315,7 @@
    "pe": 3271,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1822,
@@ -27405,7 +27405,7 @@
    "pe": 3077,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1828,
@@ -28005,7 +28005,7 @@
    "pe": 3283,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1868,
@@ -28215,7 +28215,7 @@
    "pe": 4019,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1882,
@@ -28305,7 +28305,7 @@
    "pe": 3191,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1888,
@@ -28635,7 +28635,7 @@
    "pe": 3941,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1910,
@@ -29100,7 +29100,7 @@
    "pe": 3166,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1941,
@@ -29415,7 +29415,7 @@
    "pe": 3916,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1962,
@@ -29670,7 +29670,7 @@
    "pe": 3246,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1979,
@@ -29880,7 +29880,7 @@
    "pe": 3130,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 1993,
@@ -30225,7 +30225,7 @@
    "pe": 4016,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2016,
@@ -30525,7 +30525,7 @@
    "pe": 3165,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2036,
@@ -30885,7 +30885,7 @@
    "pe": 3642,
    "cs": "ALL40%+スキル発動率1.8倍",
    "csBase": "ALL40%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2060,
@@ -31155,7 +31155,7 @@
    "pe": 2995,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2078,
@@ -31485,7 +31485,7 @@
    "pe": 3745,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2100,
@@ -31755,7 +31755,7 @@
    "pe": 4194,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2118,
@@ -32070,7 +32070,7 @@
    "pe": 4944,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2139,
@@ -32220,7 +32220,7 @@
    "pe": 3304,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2149,
@@ -32700,7 +32700,7 @@
    "pe": 3968,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2181,
@@ -32880,7 +32880,7 @@
    "pe": 3985,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2193,
@@ -33180,7 +33180,7 @@
    "pe": 4008,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2213,
@@ -33585,7 +33585,7 @@
    "pe": 3141,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2240,
@@ -33855,7 +33855,7 @@
    "pe": 3516,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2258,
@@ -34170,7 +34170,7 @@
    "pe": 2987,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2279,
@@ -34485,7 +34485,7 @@
    "pe": 3737,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2300,
@@ -34890,7 +34890,7 @@
    "pe": 3164,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2327,
@@ -35175,7 +35175,7 @@
    "pe": 3914,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2346,
@@ -35475,7 +35475,7 @@
    "pe": 3151,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2366,
@@ -35775,7 +35775,7 @@
    "pe": 4081,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2386,
@@ -36300,7 +36300,7 @@
    "pe": 6046,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2421,
@@ -36735,7 +36735,7 @@
    "pe": 3080,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2450,
@@ -36765,7 +36765,7 @@
    "pe": 3080,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2452,
@@ -37065,7 +37065,7 @@
    "pe": 3263,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2472,
@@ -37305,7 +37305,7 @@
    "pe": 3327,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2488,
@@ -37485,7 +37485,7 @@
    "pe": 3976,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2500,
@@ -37740,7 +37740,7 @@
    "pe": 4431,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2517,
@@ -38010,7 +38010,7 @@
    "pe": 3726,
    "cs": "ALL40%",
    "csBase": "ALL40%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2535,
@@ -38385,7 +38385,7 @@
    "pe": 3205,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2560,
@@ -38625,7 +38625,7 @@
    "pe": 3200,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2576,
@@ -38955,7 +38955,7 @@
    "pe": 3955,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2598,
@@ -39195,7 +39195,7 @@
    "pe": 3950,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2614,
@@ -39615,7 +39615,7 @@
    "pe": 3280,
    "cs": "Vo70%+仕上がり度50%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2642,
@@ -39765,7 +39765,7 @@
    "pe": 2246,
    "cs": "VoDa50%",
    "csBase": "VoDa50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2652,
@@ -40155,7 +40155,7 @@
    "pe": 3600,
    "cs": "ALL45%",
    "csBase": "ALL45%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2678,
@@ -40635,7 +40635,7 @@
    "pe": 4546,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2710,
@@ -41220,7 +41220,7 @@
    "pe": 3215,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2749,
@@ -41280,7 +41280,7 @@
    "pe": 3022,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2753,
@@ -41775,7 +41775,7 @@
    "pe": 3294,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2786,
@@ -41895,7 +41895,7 @@
    "pe": 4067,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2794,
@@ -41985,7 +41985,7 @@
    "pe": 4438,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2800,
@@ -42705,7 +42705,7 @@
    "pe": 3238,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2848,
@@ -42780,7 +42780,7 @@
    "pe": 3310,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2853,
@@ -43200,7 +43200,7 @@
    "pe": 3613,
    "cs": "ALL45%",
    "csBase": "ALL45%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2881,
@@ -43575,7 +43575,7 @@
    "pe": 3326,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2906,
@@ -44025,7 +44025,7 @@
    "pe": 2228,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2936,
@@ -44355,7 +44355,7 @@
    "pe": 4303,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2958,
@@ -44925,7 +44925,7 @@
    "pe": 3208,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 2996,
@@ -45195,7 +45195,7 @@
    "pe": 3357,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3014,
@@ -45960,7 +45960,7 @@
    "pe": 5028,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3065,
@@ -46290,7 +46290,7 @@
    "pe": 2788,
    "cs": "Da85%",
    "csBase": "Da85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3087,
@@ -47040,7 +47040,7 @@
    "pe": 3458,
    "cs": "ALL25%",
    "csBase": "ALL25%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3137,
@@ -47460,7 +47460,7 @@
    "pe": 3453,
    "cs": "ALL25%",
    "csBase": "ALL25%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3165,
@@ -47775,7 +47775,7 @@
    "pe": 3869,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3186,
@@ -48000,7 +48000,7 @@
    "pe": 3161,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3201,
@@ -48240,7 +48240,7 @@
    "pe": 4475,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3217,
@@ -48720,7 +48720,7 @@
    "pe": 3320,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3249,
@@ -48810,7 +48810,7 @@
    "pe": 4587,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3255,
@@ -49200,7 +49200,7 @@
    "pe": 1743,
    "cs": "Vo85%+自身と同じタイプのセンタースキルのうち、Voアップ効果のみを合算して0.7倍（ALLで0.8倍）で発動&DaとPeの値を0にする",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3281,
@@ -49335,7 +49335,7 @@
    "pe": 4105,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3290,
@@ -49410,7 +49410,7 @@
    "pe": 6677,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3295,
@@ -50130,7 +50130,7 @@
    "pe": 3787,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3343,
@@ -50580,7 +50580,7 @@
    "pe": 4134,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3373,
@@ -51090,7 +51090,7 @@
    "pe": 3713,
    "cs": "ALL45%",
    "csBase": "ALL45%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3407,
@@ -51765,7 +51765,7 @@
    "pe": 3169,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3452,
@@ -52035,7 +52035,7 @@
    "pe": 3876,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3470,
@@ -52740,7 +52740,7 @@
    "pe": 3919,
    "cs": "DaPe50%+全タイプ Vo15%",
    "csBase": "DaPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3517,
@@ -52815,7 +52815,7 @@
    "pe": 4767,
    "cs": "Pe70%+全タイプ Vo40%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3522,
@@ -53040,7 +53040,7 @@
    "pe": 3224,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3537,
@@ -53700,7 +53700,7 @@
    "pe": 6242,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3581,
@@ -54090,7 +54090,7 @@
    "pe": 3869,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3607,
@@ -54420,7 +54420,7 @@
    "pe": 3871,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3629,
@@ -54675,7 +54675,7 @@
    "pe": 4498,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3655,
@@ -54960,7 +54960,7 @@
    "pe": 4531,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3703,
@@ -55830,7 +55830,7 @@
    "pe": 3965,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3781,
@@ -55890,7 +55890,7 @@
    "pe": 3772,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3785,
@@ -56760,7 +56760,7 @@
    "pe": 3325,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3843,
@@ -56835,7 +56835,7 @@
    "pe": 3167,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3848,
@@ -57150,7 +57150,7 @@
    "pe": 3416,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3869,
@@ -57540,7 +57540,7 @@
    "pe": 3437,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3895,
@@ -57975,7 +57975,7 @@
    "pe": 3649,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3924,
@@ -58320,7 +58320,7 @@
    "pe": 3643,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 3947,
@@ -58605,7 +58605,7 @@
    "pe": 7716,
    "cs": "Pe85%+自身と同じタイプのセンタースキルのうち、Peアップ効果のみを合算して0.7倍（ALLで0.8倍）で発動、VoとDaの値を0にする",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4013,
@@ -58725,7 +58725,7 @@
    "pe": 3318,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4021,
@@ -58815,7 +58815,7 @@
    "pe": 6679,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4027,
@@ -59475,7 +59475,7 @@
    "pe": 3807,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4071,
@@ -59745,7 +59745,7 @@
    "pe": 2978,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4089,
@@ -60075,7 +60075,7 @@
    "pe": 5053,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4111,
@@ -60375,7 +60375,7 @@
    "pe": 6657,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4186,
@@ -60480,7 +60480,7 @@
    "pe": 5026,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4194,
@@ -60900,7 +60900,7 @@
    "pe": 3684,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4224,
@@ -61080,7 +61080,7 @@
    "pe": 5079,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4259,
@@ -61470,7 +61470,7 @@
    "pe": 4884,
    "cs": "VoPe55%",
    "csBase": "VoPe55%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4309,
@@ -61950,7 +61950,7 @@
    "pe": 3156,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4341,
@@ -62160,7 +62160,7 @@
    "pe": 2207,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4355,
@@ -62265,7 +62265,7 @@
    "pe": 4139,
    "cs": "Pe70%+仕上がり度50%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4362,
@@ -62385,7 +62385,7 @@
    "pe": 3380,
    "cs": "Vo70%+仕上がり度50%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4370,
@@ -63060,7 +63060,7 @@
    "pe": 4619,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4415,
@@ -63285,7 +63285,7 @@
    "pe": 3911,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4430,
@@ -63465,7 +63465,7 @@
    "pe": 2860,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4442,
@@ -63705,7 +63705,7 @@
    "pe": 6709,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4458,
@@ -64245,7 +64245,7 @@
    "pe": 3125,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4537,
@@ -64395,7 +64395,7 @@
    "pe": 3438,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4547,
@@ -64710,7 +64710,7 @@
    "pe": 4626,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4568,
@@ -64980,7 +64980,7 @@
    "pe": 3919,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4586,
@@ -65250,7 +65250,7 @@
    "pe": 3821,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4604,
@@ -65760,7 +65760,7 @@
    "pe": 4941,
    "cs": "DaPe50%",
    "csBase": "DaPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4662,
@@ -66000,7 +66000,7 @@
    "pe": 3598,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4697,
@@ -66330,7 +66330,7 @@
    "pe": 3823,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4719,
@@ -66960,7 +66960,7 @@
    "pe": 4504,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4873,
@@ -67080,7 +67080,7 @@
    "pe": 4619,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4881,
@@ -67410,7 +67410,7 @@
    "pe": 4621,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4903,
@@ -67635,7 +67635,7 @@
    "pe": 3858,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4918,
@@ -67875,7 +67875,7 @@
    "pe": 5866,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4934,
@@ -68490,7 +68490,7 @@
    "pe": 4103,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 4985,
@@ -68820,7 +68820,7 @@
    "pe": 3823,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5007,
@@ -69390,7 +69390,7 @@
    "pe": 3698,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5143,
@@ -69720,7 +69720,7 @@
    "pe": 4979,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5165,
@@ -70590,7 +70590,7 @@
    "pe": 4586,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5238,
@@ -70695,7 +70695,7 @@
    "pe": 3184,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5245,
@@ -70770,7 +70770,7 @@
    "pe": 3158,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5560,
@@ -70950,7 +70950,7 @@
    "pe": 4187,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5591,
@@ -71520,7 +71520,7 @@
    "pe": 3325,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5777,
@@ -72015,7 +72015,7 @@
    "pe": 4576,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5810,
@@ -72315,7 +72315,7 @@
    "pe": 5080,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5830,
@@ -72585,7 +72585,7 @@
    "pe": 6139,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5848,
@@ -72855,7 +72855,7 @@
    "pe": 4316,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5866,
@@ -73410,7 +73410,7 @@
    "pe": 3625,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5903,
@@ -73935,7 +73935,7 @@
    "pe": 5097,
    "cs": "VoDa50%",
    "csBase": "VoDa50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5938,
@@ -74805,7 +74805,7 @@
    "pe": 3817,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 5996,
@@ -75285,7 +75285,7 @@
    "pe": 3654,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6028,
@@ -75585,7 +75585,7 @@
    "pe": 4738,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6048,
@@ -76440,7 +76440,7 @@
    "pe": 3222,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6106,
@@ -76455,7 +76455,7 @@
    "pe": 3273,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6107,
@@ -76470,7 +76470,7 @@
    "pe": 3339,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6108,
@@ -76485,7 +76485,7 @@
    "pe": 3845,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6109,
@@ -76500,7 +76500,7 @@
    "pe": 3786,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6110,
@@ -77910,7 +77910,7 @@
    "pe": 3218,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6204,
@@ -77925,7 +77925,7 @@
    "pe": 3269,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6205,
@@ -77940,7 +77940,7 @@
    "pe": 3341,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6206,
@@ -77955,7 +77955,7 @@
    "pe": 3841,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6207,
@@ -77970,7 +77970,7 @@
    "pe": 3782,
    "cs": "All35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6208,
@@ -80115,7 +80115,7 @@
    "pe": 2957,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6352,
@@ -80460,7 +80460,7 @@
    "pe": 4166,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6375,
@@ -80910,7 +80910,7 @@
    "pe": 3906,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6405,
@@ -82080,7 +82080,7 @@
    "pe": 4325,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6487,
@@ -82545,7 +82545,7 @@
    "pe": 4729,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6518,
@@ -82725,7 +82725,7 @@
    "pe": 3875,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6530,
@@ -83205,7 +83205,7 @@
    "pe": 4188,
    "cs": "スキル発動率2.25倍",
    "csBase": "スキル発動率2.25倍",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6562,
@@ -83790,7 +83790,7 @@
    "pe": 2816,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6601,
@@ -84165,7 +84165,7 @@
    "pe": 3614,
    "cs": "Vo70%",
    "csBase": "Vo70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6626,
@@ -84465,7 +84465,7 @@
    "pe": 1772,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6646,
@@ -84705,7 +84705,7 @@
    "pe": 3787,
    "cs": "ALL35%",
    "csBase": "ALL35%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6662,
@@ -85170,7 +85170,7 @@
    "pe": 2986,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6693,
@@ -85485,7 +85485,7 @@
    "pe": 3192,
    "cs": "Da70%",
    "csBase": "Da70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6714,
@@ -85770,7 +85770,7 @@
    "pe": 4608,
    "cs": "Pe70%",
    "csBase": "Pe70%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6733,
@@ -86010,7 +86010,7 @@
    "pe": 6616,
    "cs": "Pe85%",
    "csBase": "Pe85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6749,
@@ -86700,7 +86700,7 @@
    "pe": 2799,
    "cs": "Vo85%",
    "csBase": "Vo85%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6795,
@@ -86715,7 +86715,7 @@
    "pe": 5089,
    "cs": "VoPe50%",
    "csBase": "VoPe50%",
-   "grad": false
+   "grad": true
   },
   {
    "id": 6796,
