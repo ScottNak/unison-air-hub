@@ -120,6 +120,15 @@
   .k-disco { background: #e7f0fb; color: #2b5aa0; } .k-coaching { background: #fdf1de; color: #8a5710; }
   .ob { color: #4a3a8f; font-size: 11px; }
   .foot { font-size: 10.5px; color: #888; margin-top: 6px; line-height: 1.45; }
+  .look-btn { appearance: none; border: 1px solid #cfd3e0; background: #fff; border-radius: 8px; margin-top: 8px;
+              font: inherit; font-size: 12px; font-weight: 700; color: #2d2d42; cursor: pointer; padding: 4px 10px; }
+  .look-btn:hover, .look-btn.on { background: #efecfb; border-color: #c9c3e6; }
+  table.team tr.lk-h td { border-top: 2px dashed var(--ph-bd); padding: 8px 7px 3px; font-size: 10.5px; font-weight: 800; color: #6a6f8a; }
+  table.team tr.lk td { background: var(--hl-bg); border-top: none; }
+  .look-x { appearance: none; border: none; background: none; color: #888; font: inherit; font-size: 12px; cursor: pointer; padding: 0 0 0 6px; }
+  .look-x:hover { color: #c62828; }
+  .look-pick { display: flex; gap: 6px; flex-wrap: wrap; align-items: flex-start; margin-top: 8px; }
+  .look-pick .combo-list { position: static; margin-top: 3px; width: 100%; box-shadow: none; }
   .page-version-badge {
     position: fixed; bottom: 8px; right: 10px; z-index: 9999;
     background: rgba(0,0,0,0.55); color: #fff; font: 11px/1 -apple-system, sans-serif;
@@ -137,7 +146,7 @@
 </style>
 </head>
 <body>
-<div class="page-version-badge">v4</div>
+<div class="page-version-badge">v5</div>
 <div class="wrap">
   <div class="note">
     Accuracy depends on your owned cards in the <a href="catalog.html" target="_top">Card Database</a>,
@@ -1804,6 +1813,116 @@ function worthHtml(entry) {
     }).join('') + '</tbody></table>' +
     '<div class="foot">Can be used to replace a card in the above team (at a lower gain)</div>';
 }
+
+function tabPool(entry) {
+  var inp = getBase().inputs, letter = entry.letter, jp = LETTER_TO_JP[letter], spec = entry.spec;
+  var keep = MODE === 'own' ? ownOrUpgrade : ownOrObtainable;
+  var pool = (letter === 'A' ? inp.pool : (inp.poolByColor[jp] || [])).filter(keep);
+  if (spec.mech === 'veaut' && letter !== 'A') pool = veautExtendedPool(spec.leader, jp, pool, inp.poolByColor, keep);
+  return pool.filter(function(c) { return c.groupKey !== spec.leader.groupKey; });
+}
+function slotScorer(entry) {
+  if (!entry.sc) entry.sc = makeScorer(entry.spec);
+  var spec = entry.spec, e = emptyDelta();
+  var s = {e: e, ctx: deltaCtx(entry.sc, e), L: cardUnder(spec.leader, e),
+           sup: spec.supports.map(function(c) { return cardUnder(c, e); })};
+  s.T = teamTotalWith(spec.mech, s.L, s.sup, s.ctx);
+  return s;
+}
+
+
+function supportOrder(entry) {
+  if (entry.order) return entry.order;
+  var spec = entry.spec, s = slotScorer(entry), inTeam = {};
+  var best = spec.supports.map(function() { return null; });
+  spec.supports.forEach(function(c) { inTeam[c.groupKey] = true; });
+  tabPool(entry).forEach(function(c) {
+    if (inTeam[c.groupKey]) return;
+    var x = cardUnder(c, s.e);
+    for (var i = 0; i < s.sup.length; i++) {
+      var trial = s.sup.slice();
+      trial[i] = x;
+      var t = teamTotalWith(spec.mech, s.L, trial, s.ctx);
+      if (t !== null && t !== undefined && (best[i] === null || t > best[i])) best[i] = t;
+    }
+  });
+  var loss = best.map(function(t) { return t === null ? Infinity : s.T / t - 1; });
+  return (entry.order = spec.supports.map(function(c, i) { return i; })
+    .sort(function(a, z) { return (loss[z] - loss[a]) || (a - z); }));
+}
+
+
+
+var LOOK_OPEN = false, LOOK_MEMBER = '', LOOK_CARDS = [];
+function lookPool(entry) {
+  var inTeam = {}, seen = {}, hasPlus = {};
+  teamCards(entry.spec).forEach(function(c) { inTeam[c.groupKey] = true; });
+  var pool = tabPool(entry).filter(function(c) {
+    if (inTeam[c.groupKey] || seen[c.id]) return false;
+    seen[c.id] = true;
+    return true;
+  });
+  pool.forEach(function(c) { if (c.baseId) hasPlus[c.baseId] = true; });
+  return pool.filter(function(c) { return !hasPlus[c.id]; });
+}
+function lookUp(entry, c) {
+  var spec = entry.spec, s = slotScorer(entry), x = cardUnder(c, s.e), best = null, slot = -1;
+  for (var i = 0; i < s.sup.length; i++) {
+    var trial = s.sup.slice();
+    trial[i] = x;
+    var t = teamTotalWith(spec.mech, s.L, trial, s.ctx);
+    if (t !== null && t !== undefined && (best === null || t > best)) { best = t; slot = i; }
+  }
+  return {card: c, slot: slot, pct: best === null ? null : (best / s.T - 1) * 100};
+}
+function lookCardLabel(c) { return c.song + ' (' + (SKIN_COLOR_NAMES[c.color] || c.color) + ')'; }
+function lookPickHtml(entry) {
+  LOOK_CARDS = lookPool(entry);
+  var byMember = {};
+  LOOK_CARDS.forEach(function(c) { byMember[c.member] = true; });
+  if (!byMember[LOOK_MEMBER]) LOOK_MEMBER = '';
+  var opts = '<option value="">Pick a member</option>';
+  uniairGroupOrder().forEach(function(g) {
+    var o = ROSTER[g].filter(function(m) { return byMember[m]; }).map(function(m) {
+      return '<option value="' + esc(m) + '"' + (m === LOOK_MEMBER ? ' selected' : '') + '>' + esc(uniairName(m)) + '</option>';
+    }).join('');
+    if (o) opts += '<optgroup label="' + g + '">' + o + '</optgroup>';
+  });
+  return '<div class="look-pick"><select id="look-member">' + opts + '</select>' +
+    '<div class="combo"><input type="text" id="look-card" placeholder="Search her cards" autocomplete="off"' + (LOOK_MEMBER ? '' : ' disabled') + '>' +
+    '<div class="combo-list" id="look-card-list"></div></div></div>';
+}
+function openLookList() {
+  var list = document.getElementById('look-card-list'), input = document.getElementById('look-card');
+  if (!list || !input) return;
+  var q = input.value.trim().toLowerCase(), groups = [[], [], []];
+  LOOK_CARDS.forEach(function(c) {
+    if (c.member !== LOOK_MEMBER || (q && !titleHit(c.song, q))) return;
+    groups[addGroupOf(c)].push(c);
+  });
+  var h = '';
+  groups.forEach(function(g, gi) {
+    if (!g.length) return;
+    h += '<div class="combo-group">' + ADD_GROUP_LABEL[gi] + '</div>' + g.map(function(c) {
+      return '<div class="combo-item" data-look="' + c.id + '">' + esc(lookCardLabel(c)) + '</div>';
+    }).join('');
+  });
+  list.innerHTML = h || '<div class="combo-empty">No card matches</div>';
+  list.classList.add('open');
+}
+function lookRowsHtml(entry) {
+  var r = entry.look;
+  if (!r) return '';
+  var b = getBase(), x = r.card, rep = r.slot >= 0 ? entry.spec.supports[r.slot] : null;
+  var tag = b.owned[x.id] ? 'Owned' : classifyAcquisition(x, b.owned).tag;
+  var val = r.pct === null
+    ? '<td class="num stand" title="This card cannot sit in this team">&mdash;'
+    : '<td class="num" title="' + esc('In place of ' + uniairName(rep.member) + ' / ' + rep.song) + '">' + pct(r.pct);
+  return '<tr class="lk-h"><td colspan="5">&#128269; Looked-up card</td></tr>' +
+    '<tr class="lk"><td>' + sq(x.color) + '</td><td title="' + esc(uniairName(x.member)) + '">' + esc(uniairName(x.member)) + '</td>' +
+    '<td class="song" title="' + esc(x.song) + '">' + esc(x.song) + '</td><td>' + pill(tag) + '</td>' +
+    val + '<button class="look-x" type="button" title="Clear" aria-label="Clear">&#10005;</button></td></tr>';
+}
 function candidates(letter, mode) {
   var b = getBase(), cards = leadableCards(letter);
   if (mode !== 'any') cards = cards.filter(ownOrUpgrade);
@@ -1865,7 +1984,7 @@ var RESULTS = {};
 
 var CACHE_KEY = 'uniair_public_discovery_results_v1';
 var CACHE_SV = 1;
-var PAGE_VERSION = 'v4';
+var PAGE_VERSION = 'v5';
 function cacheFp() {
   var b = getBase();
   return inputsFingerprint(b.owned, b.kz, b.disco, b.inputs.pool) + '|' + PAGE_VERSION;
@@ -2098,14 +2217,16 @@ function renderPanel() {
     (entry.added ? '<button class="rm" type="button" data-id="' + SEL.added + '">Remove from Added</button>' : '') + '</div>';
   var col = entry.isBest ? 'Team gain' : 'Gain';
   var star = function(onBest) { return onBest && !entry.isBest ? ' <span class="ob" title="Also on your best team">&#9733;</span>' : ''; };
-  var anyNeed = need.length > 0;
-  h += '<div class="two"><div><div class="sub" style="color:' + textOf(k) + '">Build this team</div><table class="team"><thead><tr><th>Color</th><th>Member</th><th>Card / Song</th><th>Status</th>' +
-    (anyNeed ? '<th class="num">Gain</th>' : '') + '</tr></thead><tbody>' +
-    teamCards(spec).map(function(x, j) {
-      var owned = !!b.owned[x.id];
+  var anyNeed = need.length > 0, showGain = anyNeed || !!entry.look;
+  var cards = teamCards(spec), rowOrder = [0].concat(supportOrder(entry).map(function(i) { return i + 1; }));
+  h += '<div class="two"><div><div class="sub" style="color:' + textOf(k) + '">Build this team</div>' +
+    '<table class="team"><thead><tr><th>Color</th><th>Member</th><th>Card / Song</th><th>Status</th>' +
+    (showGain ? '<th class="num">Gain</th>' : '') + '</tr></thead><tbody>' +
+    rowOrder.map(function(j) {
+      var x = cards[j], owned = !!b.owned[x.id];
       var tag = owned ? 'Owned' : classifyAcquisition(x, b.owned).tag;
       var val = '';
-      if (anyNeed) {
+      if (showGain) {
         if (owned) val = '<td></td>';
         else if (j === 0) val = '<td class="num stand" title="The Center: without her this is a different team">&mdash;</td>';
         else {
@@ -2118,8 +2239,10 @@ function renderPanel() {
       }
       return '<tr class="' + (j ? '' : 'lead') + '" data-j="' + j + '"><td>' + sq(x.color) + '</td><td title="' + esc(uniairName(x.member)) + '">' +
         esc(uniairName(x.member)) + '</td><td class="song" title="' + esc(x.song) + '">' + esc(x.song) + '</td><td>' + pill(tag) + '</td>' + val + '</tr>';
-    }).join('') + '</tbody></table>' +
+    }).join('') + lookRowsHtml(entry) + '</tbody></table>' +
     (anyNeed ? '<div class="foot">The gains for this team are assumed in the top right percent value.</div>' : '') +
+    '<div><button class="look-btn' + (LOOK_OPEN ? ' on' : '') + '" type="button">&#128269; Compare with another card</button></div>' +
+    (LOOK_OPEN ? lookPickHtml(entry) : '') +
     (MODE !== 'own' ? worthHtml(entry) : '') + '</div>';
   var kzHtml = '<div class="sub" style="margin-top:16px">Additional Gains: Kizuna</div>' +
     '<table><colgroup><col><col style="width:64px"><col style="width:130px"></colgroup>' +
@@ -2265,6 +2388,7 @@ document.getElementById('modes').addEventListener('click', function(e) {
   var btn = e.target.closest('button');
   if (!btn || btn.dataset.mode === MODE) return;
   MODE = btn.dataset.mode;
+  LOOK_OPEN = false;
   saveRec(MODE_KEY, {mode: MODE});
   if (RESULTS[MODE] && !RESULTS[MODE].done) delete RESULTS[MODE];
   GEN++;
@@ -2276,6 +2400,7 @@ document.getElementById('grids').addEventListener('click', function(e) {
   var c = e.target.closest('.cell[data-sel]');
   if (!c) return;
   SEL = JSON.parse(c.dataset.sel);
+  LOOK_OPEN = false;
   render();
 });
 
@@ -2292,7 +2417,41 @@ document.getElementById('panel').addEventListener('mouseleave', function() {
 });
 document.getElementById('panel').addEventListener('click', function(e) {
   var btn = e.target.closest('.rm');
-  if (btn) removeAdded(+btn.dataset.id);
+  if (btn) { removeAdded(+btn.dataset.id); return; }
+  var entry = findEntry(SEL);
+  if (!entry) return;
+  if (e.target.closest('.look-btn')) {
+    LOOK_OPEN = !LOOK_OPEN;
+    renderPanel();
+    var f = LOOK_OPEN && document.getElementById(LOOK_MEMBER ? 'look-card' : 'look-member');
+    if (f) f.focus();
+    return;
+  }
+  if (e.target.closest('.look-x')) { entry.look = null; renderPanel(); }
+});
+document.getElementById('panel').addEventListener('change', function(e) {
+  if (e.target.id !== 'look-member') return;
+  LOOK_MEMBER = e.target.value;
+  var input = document.getElementById('look-card'), list = document.getElementById('look-card-list');
+  input.value = '';
+  input.disabled = !LOOK_MEMBER;
+  if (LOOK_MEMBER) input.focus(); else list.classList.remove('open');
+});
+document.getElementById('panel').addEventListener('focusin', function(e) { if (e.target.id === 'look-card') openLookList(); });
+document.getElementById('panel').addEventListener('input', function(e) { if (e.target.id === 'look-card') openLookList(); });
+document.getElementById('panel').addEventListener('mousedown', function(e) {
+  var it = e.target.closest('[data-look]'), entry = findEntry(SEL);
+  if (!it || !entry) return;
+  e.preventDefault();
+  var id = +it.dataset.look, c = LOOK_CARDS.filter(function(x) { return x.id === id; })[0];
+  if (!c) return;
+  entry.look = lookUp(entry, c);
+  LOOK_OPEN = false;
+  renderPanel();
+});
+document.addEventListener('mousedown', function(e) {
+  var list = document.getElementById('look-card-list');
+  if (list && e.target.id !== 'look-card' && !list.contains(e.target)) list.classList.remove('open');
 });
 document.getElementById('add-member').addEventListener('change', function() { ADD_PICK = null; fillAddCards(); });
 (function() {
@@ -2313,8 +2472,12 @@ document.getElementById('add-member').addEventListener('change', function() { AD
   });
 })();
 document.getElementById('add-go').addEventListener('click', addCenter);
-var resizeTimer = null;
+
+
+var resizeTimer = null, lastWidth = window.innerWidth;
 window.addEventListener('resize', function() {
+  if (window.innerWidth === lastWidth) return;
+  lastWidth = window.innerWidth;
   clearTimeout(resizeTimer);
   resizeTimer = setTimeout(render, 120);
 });

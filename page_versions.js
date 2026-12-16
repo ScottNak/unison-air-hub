@@ -4,5 +4,5 @@ window.UNIAIR_PAGE_VERSIONS = {
   "kizuna": "v8",
   "bestteams": "v31",
   "spotlight": "v34",
-  "discovery": "v4"
+  "discovery": "v5"
 };
