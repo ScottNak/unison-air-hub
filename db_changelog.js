@@ -1,6 +1,226 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db37-2026-12-15",
+   "date": "2026-12-15",
+   "added": 26,
+   "cardCount": 5807,
+   "titles": [
+    "色とりどりの贈り物と秘めた想い",
+    "白銀の夜に温かな想いを包んで"
+   ],
+   "cards": [
+    {
+     "id": 6796,
+     "color": "G",
+     "memberEn": "Kosaka Marino",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoPe50%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6797,
+     "color": "B",
+     "memberEn": "Ozono Rei",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoDa50%",
+     "sk": 0.0324
+    },
+    {
+     "id": 6798,
+     "color": "Y",
+     "memberEn": "Meguro Hiro",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0252
+    },
+    {
+     "id": 6799,
+     "color": "P",
+     "memberEn": "Odakura Reina",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoPe50%",
+     "sk": 0.025
+    },
+    {
+     "id": 6800,
+     "color": "R",
+     "memberEn": "Ishimori Rika",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Da70%",
+     "sk": 0.0173
+    },
+    {
+     "id": 6801,
+     "color": "B",
+     "memberEn": "Murayama Miu",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0067
+    },
+    {
+     "id": 6802,
+     "color": "G",
+     "memberEn": "Tamura Hono",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6803,
+     "color": "P",
+     "memberEn": "Inaguma Hina",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Vo85%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6804,
+     "color": "Y",
+     "memberEn": "Murai Yu",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "DaPe50%",
+     "sk": 0.0324
+    },
+    {
+     "id": 6805,
+     "color": "G",
+     "memberEn": "Morita Hikaru",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "VoDa50%",
+     "sk": 0.025
+    },
+    {
+     "id": 6806,
+     "color": "Y",
+     "memberEn": "Yamakawa Ui",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0246
+    },
+    {
+     "id": 6807,
+     "color": "R",
+     "memberEn": "Matono Mio",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Vo70%",
+     "sk": 0.0163
+    },
+    {
+     "id": 6808,
+     "color": "B",
+     "memberEn": "Asai Konomi",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Vo70%",
+     "sk": 0.0078
+    },
+    {
+     "id": 6809,
+     "color": "P",
+     "memberEn": "Katsumata Haru",
+     "title": "色とりどりの贈り物と秘めた想い",
+     "cs": "Pe70%",
+     "sk": 0.0
+    },
+    {
+     "id": 6810,
+     "color": "R",
+     "memberEn": "Kuramori Hinano",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "DaPe50%",
+     "sk": 0.0349
+    },
+    {
+     "id": 6811,
+     "color": "Y",
+     "memberEn": "Hirao Honoka",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "VoPe50%",
+     "sk": 0.034
+    },
+    {
+     "id": 6812,
+     "color": "Y",
+     "memberEn": "Konishi Nanami",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6813,
+     "color": "G",
+     "memberEn": "Yamashita Haruka",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "VoDa50%",
+     "sk": 0.0246
+    },
+    {
+     "id": 6814,
+     "color": "B",
+     "memberEn": "Kosaka Nao",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo70%",
+     "sk": 0.0163
+    },
+    {
+     "id": 6815,
+     "color": "P",
+     "memberEn": "Sato Yu",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.0078
+    },
+    {
+     "id": 6816,
+     "color": "G",
+     "memberEn": "Takeuchi Kirari",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Da85%",
+     "sk": 0.034
+    },
+    {
+     "id": 6817,
+     "color": "R",
+     "memberEn": "Ono Manami",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo85%",
+     "sk": 0.0334
+    },
+    {
+     "id": 6818,
+     "color": "P",
+     "memberEn": "Sakai Nina",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo70%",
+     "sk": 0.025
+    },
+    {
+     "id": 6819,
+     "color": "B",
+     "memberEn": "Kamimura Hinano",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "VoPe50%",
+     "sk": 0.0232
+    },
+    {
+     "id": 6820,
+     "color": "Y",
+     "memberEn": "Shimizu Rio",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Pe70%",
+     "sk": 0.0163
+    },
+    {
+     "id": 6821,
+     "color": "R",
+     "memberEn": "Takahashi Mikuni",
+     "title": "白銀の夜に温かな想いを包んで",
+     "cs": "Vo70%",
+     "sk": 0.0078
+    }
+   ]
+  },
+  {
    "version": "db36-2026-12-12",
    "date": "2026-12-12",
    "added": 2,
@@ -1971,96 +2191,6 @@ window.UNIAIR_DB_CHANGELOG = {
    "titles": [],
    "cards": [],
    "note": "Fixed cards with incorrect stats"
-  },
-  {
-   "version": "db17-2026-09-10",
-   "date": "2026-09-10",
-   "added": 10,
-   "cardCount": 5562,
-   "titles": [],
-   "cards": [
-    {
-     "id": 6567,
-     "color": "R",
-     "memberEn": "Kanemura Miku",
-     "title": "HAPPY 24th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6568,
-     "color": "B",
-     "memberEn": "Kosaka Nao",
-     "title": "HAPPY 24th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6569,
-     "color": "G",
-     "memberEn": "Fujiyoshi Karin",
-     "title": "HAPPY 25th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6570,
-     "color": "Y",
-     "memberEn": "Morita Hikaru",
-     "title": "HAPPY 25th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6571,
-     "color": "G",
-     "memberEn": "Odakura Reina",
-     "title": "HAPPY 22nd BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6572,
-     "color": "G",
-     "memberEn": "Kojima Nagisa",
-     "title": "HAPPY 21st BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6573,
-     "color": "R",
-     "memberEn": "Murai Yū",
-     "title": "HAPPY 22nd BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6574,
-     "color": "P",
-     "memberEn": "Ishizuka Tamaki",
-     "title": "HAPPY 22nd BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6575,
-     "color": "B",
-     "memberEn": "Fujishima Kaho",
-     "title": "HAPPY 20th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6576,
-     "color": "G",
-     "memberEn": "Satō Yū",
-     "title": "HAPPY 20th BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    }
-   ],
-   "note": "Birthday Cards"
   }
  ]
 };
