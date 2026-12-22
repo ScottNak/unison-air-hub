@@ -1,6 +1,6 @@
 {
- "version": "db38-2026-12-16",
- "cardCount": 5807,
+ "version": "db39-2026-12-21",
+ "cardCount": 5808,
  "cards": [
   {
    "id": 1,
@@ -87105,6 +87105,21 @@
    "pe": 3822,
    "cs": "Vo70%",
    "csBase": "Vo70%",
+   "grad": false
+  },
+  {
+   "id": 6822,
+   "color": "G",
+   "title": "HAPPY 22nd BIRTHDAY",
+   "member": "浅井恋乃未",
+   "memberEn": "Asai Konomi",
+   "tot": 11866,
+   "sk": 0.0368,
+   "vo": 3782,
+   "da": 3872,
+   "pe": 3782,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
    "grad": false
   }
  ]

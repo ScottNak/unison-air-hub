@@ -1,6 +1,25 @@
 {
  "entries": [
   {
+   "version": "db39-2026-12-21",
+   "date": "2026-12-21",
+   "added": 1,
+   "cardCount": 5808,
+   "titles": [
+    "HAPPY 22nd BIRTHDAY"
+   ],
+   "cards": [
+    {
+     "id": 6822,
+     "color": "G",
+     "memberEn": "Asai Konomi",
+     "title": "HAPPY 22nd BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    }
+   ]
+  },
+  {
    "version": "db38-2026-12-16",
    "date": "2026-12-16",
    "added": 0,
@@ -2186,15 +2205,6 @@
      "sk": 0.0067
     }
    ]
-  },
-  {
-   "version": "db19-2026-09-21",
-   "date": "2026-09-21",
-   "added": 0,
-   "cardCount": 5562,
-   "titles": [],
-   "cards": [],
-   "note": "Updated english text of member names"
   }
  ]
 }
