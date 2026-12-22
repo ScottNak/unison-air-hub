@@ -1,6 +1,1131 @@
 window.UNIAIR_DB_CHANGELOG = {
  "entries": [
   {
+   "version": "db40-2026-12-22",
+   "date": "2026-12-22",
+   "added": 0,
+   "cardCount": 5808,
+   "titles": [],
+   "cards": [],
+   "note": "159 cards updated",
+   "updated": 159,
+   "updatedCards": [
+    {
+     "id": 2346,
+     "color": "G",
+     "memberEn": "Yamasaki Ten",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2347,
+     "color": "Y",
+     "memberEn": "Kosaka Marino",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2348,
+     "color": "R",
+     "memberEn": "Masumoto Kira",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2349,
+     "color": "B",
+     "memberEn": "Inoue Rina",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2350,
+     "color": "R",
+     "memberEn": "Sugai Yuka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2351,
+     "color": "P",
+     "memberEn": "Endo Hikari",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2352,
+     "color": "B",
+     "memberEn": "Fujiyoshi Karin",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2353,
+     "color": "P",
+     "memberEn": "Uemura Rina",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2354,
+     "color": "G",
+     "memberEn": "Kobayashi Yui",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2355,
+     "color": "Y",
+     "memberEn": "Koike Minami",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2356,
+     "color": "B",
+     "memberEn": "Moriya Rena",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2357,
+     "color": "R",
+     "memberEn": "Morita Hikaru",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2358,
+     "color": "Y",
+     "memberEn": "Saito Fuyuka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2359,
+     "color": "P",
+     "memberEn": "Ozono Rei",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2360,
+     "color": "G",
+     "memberEn": "Seki Yumiko",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2361,
+     "color": "Y",
+     "memberEn": "Habu Mizuho",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2362,
+     "color": "P",
+     "memberEn": "Tamura Hono",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2363,
+     "color": "R",
+     "memberEn": "Takemoto Yui",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2364,
+     "color": "B",
+     "memberEn": "Onuma Akiho",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2365,
+     "color": "G",
+     "memberEn": "Matsuda Rina",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2366,
+     "color": "R",
+     "memberEn": "Kosaka Nao",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2367,
+     "color": "B",
+     "memberEn": "Ushio Sarina",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2368,
+     "color": "P",
+     "memberEn": "Takamoto Ayaka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2369,
+     "color": "Y",
+     "memberEn": "Hamagishi Hiyori",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2370,
+     "color": "B",
+     "memberEn": "Higashimura Mei",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2371,
+     "color": "P",
+     "memberEn": "Miyata Manamo",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2372,
+     "color": "Y",
+     "memberEn": "Kato Shiho",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2373,
+     "color": "R",
+     "memberEn": "Yamaguchi Haruyo",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2374,
+     "color": "G",
+     "memberEn": "Kageyama Yuka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2375,
+     "color": "G",
+     "memberEn": "Sasaki Kumi",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2376,
+     "color": "P",
+     "memberEn": "Matsuda Konoka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2377,
+     "color": "Y",
+     "memberEn": "Takahashi Mikuni",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2378,
+     "color": "G",
+     "memberEn": "Saito Kyoko",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2379,
+     "color": "R",
+     "memberEn": "Kamimura Hinano",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2380,
+     "color": "Y",
+     "memberEn": "Kawata Hina",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2381,
+     "color": "R",
+     "memberEn": "Kanemura Miku",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2382,
+     "color": "B",
+     "memberEn": "Takase Mana",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2383,
+     "color": "G",
+     "memberEn": "Nibu Akari",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2384,
+     "color": "B",
+     "memberEn": "Tomita Suzuka",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 2385,
+     "color": "P",
+     "memberEn": "Morimoto Marie",
+     "title": "UNI'S ON AIR 3rd ANNIVERSARY",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3225,
+     "color": "B",
+     "memberEn": "Uemura Rina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3226,
+     "color": "G",
+     "memberEn": "Kojima Nagisa",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3227,
+     "color": "R",
+     "memberEn": "Kobayashi Yui",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3228,
+     "color": "Y",
+     "memberEn": "Saito Fuyuka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3229,
+     "color": "R",
+     "memberEn": "Yamashita Shizuki",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3230,
+     "color": "G",
+     "memberEn": "Yamasaki Ten",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3231,
+     "color": "B",
+     "memberEn": "Ishimori Rika",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3232,
+     "color": "P",
+     "memberEn": "Masumoto Kira",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3233,
+     "color": "Y",
+     "memberEn": "Odakura Reina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3234,
+     "color": "B",
+     "memberEn": "Onuma Akiho",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3235,
+     "color": "R",
+     "memberEn": "Kosaka Marino",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3236,
+     "color": "G",
+     "memberEn": "Fujiyoshi Karin",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3237,
+     "color": "P",
+     "memberEn": "Matono Mio",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3238,
+     "color": "B",
+     "memberEn": "Nakashima Yuzuki",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3239,
+     "color": "P",
+     "memberEn": "Taniguchi Airi",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3240,
+     "color": "Y",
+     "memberEn": "Tamura Hono",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3241,
+     "color": "G",
+     "memberEn": "Murai Yu",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3242,
+     "color": "R",
+     "memberEn": "Inoue Rina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3243,
+     "color": "Y",
+     "memberEn": "Takemoto Yui",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3244,
+     "color": "P",
+     "memberEn": "Murayama Miu",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3245,
+     "color": "B",
+     "memberEn": "Morita Hikaru",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3246,
+     "color": "R",
+     "memberEn": "Mukai Itoha",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3247,
+     "color": "P",
+     "memberEn": "Moriya Rena",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3248,
+     "color": "B",
+     "memberEn": "Matsuda Rina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3249,
+     "color": "G",
+     "memberEn": "Endo Riko",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3250,
+     "color": "Y",
+     "memberEn": "Ozono Rei",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3251,
+     "color": "G",
+     "memberEn": "Kosaka Nao",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3252,
+     "color": "P",
+     "memberEn": "Kawata Hina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3253,
+     "color": "R",
+     "memberEn": "Takahashi Mikuni",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3254,
+     "color": "Y",
+     "memberEn": "Morimoto Marie",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3255,
+     "color": "P",
+     "memberEn": "Hirao Honoka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3256,
+     "color": "Y",
+     "memberEn": "Takamoto Ayaka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3257,
+     "color": "B",
+     "memberEn": "Hamagishi Hiyori",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3258,
+     "color": "B",
+     "memberEn": "Takeuchi Kirari",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3259,
+     "color": "R",
+     "memberEn": "Yamaguchi Haruyo",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3260,
+     "color": "G",
+     "memberEn": "Konishi Nanami",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3261,
+     "color": "Y",
+     "memberEn": "Matsuda Konoka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3262,
+     "color": "R",
+     "memberEn": "Watanabe Rina",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3263,
+     "color": "G",
+     "memberEn": "Tomita Suzuka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3264,
+     "color": "B",
+     "memberEn": "Ishizuka Tamaki",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3265,
+     "color": "R",
+     "memberEn": "Kato Shiho",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3266,
+     "color": "G",
+     "memberEn": "Shogenji Yoko",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3267,
+     "color": "P",
+     "memberEn": "Sasaki Mirei",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3268,
+     "color": "P",
+     "memberEn": "Fujishima Kaho",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3269,
+     "color": "Y",
+     "memberEn": "Sasaki Kumi",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3270,
+     "color": "R",
+     "memberEn": "Higashimura Mei",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3271,
+     "color": "B",
+     "memberEn": "Shimizu Rio",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3272,
+     "color": "Y",
+     "memberEn": "Kanemura Miku",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3273,
+     "color": "P",
+     "memberEn": "Yamashita Haruka",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3274,
+     "color": "Y",
+     "memberEn": "Kamimura Hinano",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3275,
+     "color": "G",
+     "memberEn": "Saito Kyoko",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3276,
+     "color": "B",
+     "memberEn": "Hiraoka Mitsuki",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3277,
+     "color": "P",
+     "memberEn": "Takase Mana",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3278,
+     "color": "G",
+     "memberEn": "Miyachi Sumire",
+     "title": "NEW YEAR'24",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3800,
+     "color": "P",
+     "memberEn": "Shimizu Rio",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3801,
+     "color": "G",
+     "memberEn": "Ishizuka Tamaki",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3802,
+     "color": "P",
+     "memberEn": "Hirao Honoka",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3803,
+     "color": "B",
+     "memberEn": "Miyachi Sumire",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3804,
+     "color": "G",
+     "memberEn": "Konishi Nanami",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3805,
+     "color": "R",
+     "memberEn": "Shogenji Yoko",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3806,
+     "color": "Y",
+     "memberEn": "Takeuchi Kirari",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3807,
+     "color": "B",
+     "memberEn": "Hiraoka Mitsuki",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3808,
+     "color": "B",
+     "memberEn": "Yamashita Haruka",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3809,
+     "color": "R",
+     "memberEn": "Watanabe Rina",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3810,
+     "color": "Y",
+     "memberEn": "Fujishima Kaho",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3811,
+     "color": "B",
+     "memberEn": "Endo Riko",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3812,
+     "color": "P",
+     "memberEn": "Odakura Reina",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3813,
+     "color": "R",
+     "memberEn": "Yamashita Shizuki",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3814,
+     "color": "Y",
+     "memberEn": "Kojima Nagisa",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3815,
+     "color": "G",
+     "memberEn": "Ishimori Rika",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3816,
+     "color": "B",
+     "memberEn": "Matono Mio",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3817,
+     "color": "R",
+     "memberEn": "Mukai Itoha",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3818,
+     "color": "G",
+     "memberEn": "Murayama Miu",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3819,
+     "color": "Y",
+     "memberEn": "Murai Yu",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3820,
+     "color": "Y",
+     "memberEn": "Nakashima Yuzuki",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 3821,
+     "color": "P",
+     "memberEn": "Taniguchi Airi",
+     "title": "新参者",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4357,
+     "color": "B",
+     "memberEn": "Kojima Nagisa",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4358,
+     "color": "Y",
+     "memberEn": "Inoue Rina",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4359,
+     "color": "G",
+     "memberEn": "Yamashita Shizuki",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4360,
+     "color": "P",
+     "memberEn": "Kosaka Marino",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4361,
+     "color": "R",
+     "memberEn": "Matsuda Rina",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4362,
+     "color": "B",
+     "memberEn": "Moriya Rena",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4363,
+     "color": "R",
+     "memberEn": "Taniguchi Airi",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4364,
+     "color": "G",
+     "memberEn": "Ishimori Rika",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4365,
+     "color": "P",
+     "memberEn": "Miyachi Sumire",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4366,
+     "color": "R",
+     "memberEn": "Watanabe Rina",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4367,
+     "color": "Y",
+     "memberEn": "Kosaka Nao",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4368,
+     "color": "P",
+     "memberEn": "Yamashita Haruka",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4369,
+     "color": "G",
+     "memberEn": "Morimoto Marie",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4370,
+     "color": "B",
+     "memberEn": "Ishizuka Tamaki",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4371,
+     "color": "R",
+     "memberEn": "Takeuchi Kirari",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4372,
+     "color": "R",
+     "memberEn": "Nakashima Yuzuki",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4373,
+     "color": "P",
+     "memberEn": "Odakura Reina",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4374,
+     "color": "G",
+     "memberEn": "Onuma Akiho",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4375,
+     "color": "Y",
+     "memberEn": "Matono Mio",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4376,
+     "color": "B",
+     "memberEn": "Tamura Hono",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4377,
+     "color": "Y",
+     "memberEn": "Endo Riko",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4378,
+     "color": "P",
+     "memberEn": "Murai Yu",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4379,
+     "color": "R",
+     "memberEn": "Yamasaki Ten",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4380,
+     "color": "Y",
+     "memberEn": "Masumoto Kira",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4381,
+     "color": "P",
+     "memberEn": "Morita Hikaru",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4382,
+     "color": "R",
+     "memberEn": "Ozono Rei",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4383,
+     "color": "B",
+     "memberEn": "Endo Hikari",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4384,
+     "color": "P",
+     "memberEn": "Fujiyoshi Karin",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4385,
+     "color": "G",
+     "memberEn": "Mukai Itoha",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4386,
+     "color": "Y",
+     "memberEn": "Takemoto Yui",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4387,
+     "color": "B",
+     "memberEn": "Murayama Miu",
+     "title": "チアフル・シュート",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4388,
+     "color": "Y",
+     "memberEn": "Kamimura Hinano",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4389,
+     "color": "R",
+     "memberEn": "Hiraoka Mitsuki",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4390,
+     "color": "G",
+     "memberEn": "Fujishima Kaho",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4391,
+     "color": "B",
+     "memberEn": "Konishi Nanami",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4392,
+     "color": "P",
+     "memberEn": "Kanemura Miku",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4393,
+     "color": "G",
+     "memberEn": "Shimizu Rio",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4394,
+     "color": "G",
+     "memberEn": "Hirao Honoka",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4395,
+     "color": "B",
+     "memberEn": "Tomita Suzuka",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4396,
+     "color": "P",
+     "memberEn": "Yamaguchi Haruyo",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4397,
+     "color": "R",
+     "memberEn": "Kawata Hina",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4398,
+     "color": "Y",
+     "memberEn": "Shogenji Yoko",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    },
+    {
+     "id": 4399,
+     "color": "B",
+     "memberEn": "Matsuda Konoka",
+     "title": "ハピネス・スマッシュ",
+     "change": "Lv 100 Unlocked (All stats +440)"
+    }
+   ]
+  },
+  {
    "version": "db39-2026-12-21",
    "date": "2026-12-21",
    "added": 1,
@@ -1744,465 +2869,6 @@ window.UNIAIR_DB_CHANGELOG = {
      "title": "HAPPY 19th BIRTHDAY",
      "cs": "ALL35%",
      "sk": 0.0163
-    }
-   ]
-  },
-  {
-   "version": "db20-2026-09-23",
-   "date": "2026-09-23",
-   "added": 56,
-   "cardCount": 5618,
-   "titles": [
-    "UNI'S ON AIR 7th ANNIVERSARY"
-   ],
-   "cards": [
-    {
-     "id": 6577,
-     "color": "G",
-     "memberEn": "Moriya Rena",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "VoPe50%",
-     "sk": 0.0334
-    },
-    {
-     "id": 6578,
-     "color": "R",
-     "memberEn": "Odakura Reina",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "ALL45%",
-     "sk": 0.0324
-    },
-    {
-     "id": 6579,
-     "color": "B",
-     "memberEn": "Fujiyoshi Karin",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6580,
-     "color": "Y",
-     "memberEn": "Endo Riko",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6581,
-     "color": "R",
-     "memberEn": "Meguro Hiro",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6582,
-     "color": "G",
-     "memberEn": "Endo Hikari",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6583,
-     "color": "B",
-     "memberEn": "Taniguchi Airi",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6584,
-     "color": "P",
-     "memberEn": "Murai Yu",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6585,
-     "color": "P",
-     "memberEn": "Yamakawa Ui",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo85%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6586,
-     "color": "P",
-     "memberEn": "Onuma Akiho",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe85%",
-     "sk": 0.034
-    },
-    {
-     "id": 6587,
-     "color": "R",
-     "memberEn": "Nakagawa Chihiro",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6588,
-     "color": "B",
-     "memberEn": "Ishimori Rika",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6589,
-     "color": "G",
-     "memberEn": "Asai Konomi",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6590,
-     "color": "B",
-     "memberEn": "Inaguma Hina",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6591,
-     "color": "Y",
-     "memberEn": "Yamasaki Ten",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6592,
-     "color": "R",
-     "memberEn": "Tamura Hono",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6593,
-     "color": "B",
-     "memberEn": "Yamada Momomi",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da85%",
-     "sk": 0.0349
-    },
-    {
-     "id": 6594,
-     "color": "G",
-     "memberEn": "Kojima Nagisa",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo85%",
-     "sk": 0.0324
-    },
-    {
-     "id": 6595,
-     "color": "G",
-     "memberEn": "Matono Mio",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6596,
-     "color": "Y",
-     "memberEn": "Kosaka Marino",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6597,
-     "color": "Y",
-     "memberEn": "Sato Neo",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6598,
-     "color": "P",
-     "memberEn": "Nakashima Yuzuki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6599,
-     "color": "R",
-     "memberEn": "Yamashita Shizuki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6600,
-     "color": "G",
-     "memberEn": "Matsuda Rina",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo85%",
-     "sk": 0.034
-    },
-    {
-     "id": 6601,
-     "color": "P",
-     "memberEn": "Mukai Itoha",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da85%",
-     "sk": 0.0334
-    },
-    {
-     "id": 6602,
-     "color": "Y",
-     "memberEn": "Ozono Rei",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6603,
-     "color": "R",
-     "memberEn": "Matsumoto Wako",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6604,
-     "color": "B",
-     "memberEn": "Katsumata Haru",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6605,
-     "color": "P",
-     "memberEn": "Morita Hikaru",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0067
-    },
-    {
-     "id": 6606,
-     "color": "Y",
-     "memberEn": "Murayama Miu",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6607,
-     "color": "R",
-     "memberEn": "Ono Manami",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo85%",
-     "sk": 0.034
-    },
-    {
-     "id": 6608,
-     "color": "G",
-     "memberEn": "Takeuchi Kirari",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da85%",
-     "sk": 0.0324
-    },
-    {
-     "id": 6609,
-     "color": "P",
-     "memberEn": "Sato Yu",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6610,
-     "color": "G",
-     "memberEn": "Konishi Nanami",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6611,
-     "color": "R",
-     "memberEn": "Fujishima Kaho",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6612,
-     "color": "Y",
-     "memberEn": "Tsurusaki Niko",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6613,
-     "color": "B",
-     "memberEn": "Shimizu Rio",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6614,
-     "color": "Y",
-     "memberEn": "Hiraoka Mitsuki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da85%",
-     "sk": 0.0349
-    },
-    {
-     "id": 6615,
-     "color": "R",
-     "memberEn": "Ishizuka Tamaki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe85%",
-     "sk": 0.0324
-    },
-    {
-     "id": 6616,
-     "color": "G",
-     "memberEn": "Katayama Saki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6617,
-     "color": "B",
-     "memberEn": "Watanabe Rina",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0232
-    },
-    {
-     "id": 6618,
-     "color": "R",
-     "memberEn": "Takai Rika",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6619,
-     "color": "B",
-     "memberEn": "Takahashi Mikuni",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0067
-    },
-    {
-     "id": 6620,
-     "color": "P",
-     "memberEn": "Kosaka Nao",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0
-    },
-    {
-     "id": 6621,
-     "color": "R",
-     "memberEn": "Yamashita Haruka",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "VoDa50%",
-     "sk": 0.0349
-    },
-    {
-     "id": 6622,
-     "color": "Y",
-     "memberEn": "Shimoda Izuki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe85%",
-     "sk": 0.0334
-    },
-    {
-     "id": 6623,
-     "color": "P",
-     "memberEn": "Kanemura Miku",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6624,
-     "color": "B",
-     "memberEn": "Hirao Honoka",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0246
-    },
-    {
-     "id": 6625,
-     "color": "G",
-     "memberEn": "Morimoto Marie",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6626,
-     "color": "P",
-     "memberEn": "Ota Mizuki",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0078
-    },
-    {
-     "id": 6627,
-     "color": "Y",
-     "memberEn": "Sakai Nina",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da85%",
-     "sk": 0.0368
-    },
-    {
-     "id": 6628,
-     "color": "B",
-     "memberEn": "Matsuo Sakura",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "DaPe50%",
-     "sk": 0.0324
-    },
-    {
-     "id": 6629,
-     "color": "P",
-     "memberEn": "Shogenji Yoko",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Vo70%",
-     "sk": 0.0252
-    },
-    {
-     "id": 6630,
-     "color": "R",
-     "memberEn": "Kuramori Hinano",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.025
-    },
-    {
-     "id": 6631,
-     "color": "G",
-     "memberEn": "Miyachi Sumire",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Da70%",
-     "sk": 0.0173
-    },
-    {
-     "id": 6632,
-     "color": "Y",
-     "memberEn": "Kamimura Hinano",
-     "title": "UNI'S ON AIR 7th ANNIVERSARY",
-     "cs": "Pe70%",
-     "sk": 0.0067
     }
    ]
   }
