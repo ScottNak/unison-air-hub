@@ -1,6 +1,6 @@
 {
- "version": "db40-2026-12-22",
- "cardCount": 5808,
+ "version": "db41-2026-12-25",
+ "cardCount": 5810,
  "cards": [
   {
    "id": 1,
@@ -87118,6 +87118,36 @@
    "vo": 3782,
    "da": 3872,
    "pe": 3782,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
+   "grad": false
+  },
+  {
+   "id": 6823,
+   "color": "G",
+   "title": "HAPPY 20th BIRTHDAY",
+   "member": "片山紗希",
+   "memberEn": "Katayama Saki",
+   "tot": 11868,
+   "sk": 0.0368,
+   "vo": 3782,
+   "da": 3876,
+   "pe": 3780,
+   "cs": "ALL35%",
+   "csBase": "ALL35%",
+   "grad": false
+  },
+  {
+   "id": 6824,
+   "color": "B",
+   "title": "HAPPY 20th BIRTHDAY",
+   "member": "下田衣珠季",
+   "memberEn": "Shimoda Izuki",
+   "tot": 11868,
+   "sk": 0.0368,
+   "vo": 3782,
+   "da": 3876,
+   "pe": 3780,
    "cs": "ALL35%",
    "csBase": "ALL35%",
    "grad": false

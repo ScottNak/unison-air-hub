@@ -1,6 +1,33 @@
 {
  "entries": [
   {
+   "version": "db41-2026-12-25",
+   "date": "2026-12-25",
+   "added": 2,
+   "cardCount": 5810,
+   "titles": [
+    "HAPPY 20th BIRTHDAY"
+   ],
+   "cards": [
+    {
+     "id": 6823,
+     "color": "G",
+     "memberEn": "Katayama Saki",
+     "title": "HAPPY 20th BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    },
+    {
+     "id": 6824,
+     "color": "B",
+     "memberEn": "Shimoda Izuki",
+     "title": "HAPPY 20th BIRTHDAY",
+     "cs": "ALL35%",
+     "sk": 0.0368
+    }
+   ]
+  },
+  {
    "version": "db40-2026-12-22",
    "date": "2026-12-22",
    "added": 0,
@@ -2839,34 +2866,6 @@
      "color": "P",
      "memberEn": "Hirao Honoka",
      "title": "HAPPY 23rd BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    }
-   ]
-  },
-  {
-   "version": "db21-2026-09-23",
-   "date": "2026-09-23",
-   "added": 2,
-   "cardCount": 5620,
-   "titles": [
-    "HAPPY 21st BIRTHDAY",
-    "HAPPY 19th BIRTHDAY"
-   ],
-   "cards": [
-    {
-     "id": 6633,
-     "color": "B",
-     "memberEn": "Yamakawa Ui",
-     "title": "HAPPY 21st BIRTHDAY",
-     "cs": "ALL35%",
-     "sk": 0.0163
-    },
-    {
-     "id": 6634,
-     "color": "Y",
-     "memberEn": "Nakagawa Chihiro",
-     "title": "HAPPY 19th BIRTHDAY",
      "cs": "ALL35%",
      "sk": 0.0163
     }
