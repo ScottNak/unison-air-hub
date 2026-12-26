@@ -5,5 +5,5 @@ window.UNIAIR_PAGE_VERSIONS = {
   "bestteams": "v31",
   "spotlight": "v34",
   "discovery": "v5",
-  "songranking": "v1"
+  "songranking": "v2"
 };

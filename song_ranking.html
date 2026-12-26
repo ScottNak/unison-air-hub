@@ -80,6 +80,14 @@
   .up.ctr { background: #c2500a; text-shadow: 0 1px 1px rgba(0,0,0,.3); }
   .tm td:last-child:not([colspan]) { white-space: nowrap; }
   .sk-arrow { color: #1c7a2e; font-weight: 800; }
+  .lead-mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    margin-left: 5px; width: 16px; height: 16px; border-radius: 50%;
+    background: #ff6f00; color: #fff; font-size: 11px; font-weight: 900;
+    cursor: help; vertical-align: text-bottom; box-shadow: 0 1px 2px rgba(0,0,0,.2);
+  }
+  .lead-mark.bond { background: #d32f2f; }
+  .lead-mark.bond:hover, .lead-mark.bond:focus { background: #2d2d42; outline: none; }
   .bond-short { color: #d32f2f; font-weight: 800; }
   h3 { margin: 16px 0 6px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: #6a4fc9; }
   .worth { margin-top: 16px; border-top: 1px solid #eee; }
@@ -126,7 +134,7 @@
 </style>
 </head>
 <body>
-<div class="page-version-badge">v1</div>
+<div class="page-version-badge">v2</div>
 <div class="wrap">
   <div class="soon hide" id="soon">&#9888; The new song bonus (120%) isn't active until the Dec 28 maintenance is finished (~5PM JP Time)</div>
   <div class="note">
