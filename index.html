@@ -404,7 +404,7 @@
 </head>
 <body>
 <div class="notice-banner" id="notice-banner" role="status">
-  <div class="notice-text">Performance improvement added to Card DB table. Disco &amp; Kizuna pages no longer need refreshing after adding new owned cards</div>
+  <div class="notice-text">A new song ranking tab has been added to help you with the new Song Ranking feature. The 120% bonus is assumed<span id="notice-until"> (not live until Dec 28 5PM JP Time)</span></div>
   <button type="button" class="notice-close" id="notice-close" aria-label="Close">&#10005;</button>
 </div>
 <header>
@@ -428,7 +428,7 @@
     <input type="file" id="hub-import-file" accept="application/json" style="display:none">
     <span class="save-note" id="hub-save-note">&nbsp;</span>
   </div>
-  <div class="page-version-badge">v22</div>
+  <div class="page-version-badge">v23</div>
 </header>
 
 <div class="corner-left" id="corner-left">
@@ -437,7 +437,7 @@
 </div>
 <script>
 (function () {
-  var KEY = 'uniair_hub_notice_no_refresh_2026_12';
+  var KEY = 'uniair_hub_notice_song_ranking_2026_12';
   var el = document.getElementById('notice-banner');
   var closed = false;
   try { closed = localStorage.getItem(KEY) === '1'; } catch (e) { }
@@ -449,6 +449,8 @@
   document.getElementById('notice-btn').addEventListener('click', function () {
     el.classList.add('open');
   });
+  var left = Date.UTC(2026, 11, 28, 11) - Date.now(), until = document.getElementById('notice-until');
+  if (left <= 0) until.remove(); else setTimeout(function () { until.remove(); }, left);
 })();
 </script>
 
@@ -725,7 +727,8 @@
     { id: "kizuna", label: "Kizuna Bond", file: "kizuna.html" },
     { id: "bestteams", label: "Best Teams", file: "best_teams.html" },
     { id: "spotlight", label: "Spotlight", file: "spotlight.html" },
-    { id: "discovery", label: "Discovery", file: "discovery.html" }
+    { id: "discovery", label: "Discovery", file: "discovery.html" },
+    { id: "songranking", label: "Song Ranking", file: "song_ranking.html" }
   ];
 
   var tabsEl = document.getElementById('tabs');
@@ -735,7 +738,7 @@
 
   var INPUT_KEYS = ['uniair_public_owned', 'uniair_public_kizuna_v1',
                     'uniair_public_song_overview_overrides_v1'];
-  var RECALC_PAGES = { bestteams: true, spotlight: true, discovery: true };
+  var RECALC_PAGES = { bestteams: true, spotlight: true, discovery: true, songranking: true };
   var lastInputSig = {};
 
   function inputSignature() {
@@ -899,7 +902,7 @@
   }
 
   function missingLabels(replies) {
-    var silent = { bestteams: true, discovery: true };
+    var silent = { bestteams: true, discovery: true, songranking: true };
     return pages
       .filter(function (p) { return !silent[p.id] && !(p.id in replies); })
       .map(function (p) { return p.label; });
